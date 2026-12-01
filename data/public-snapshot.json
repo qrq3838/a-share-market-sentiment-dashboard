@@ -1,1491 +1,1491 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T22:41:16.261813+08:00",
+  "generated_at": "2026-12-01T22:41:13.492557+08:00",
   "workbook_name": "服务器市场情绪聚合归档",
   "data_source": "Wind/data_interface history through 2026-08-07; Ricequant RQData incremental thereafter",
-  "latest_complete_date": "2026-11-30",
-  "previous_complete_date": "2026-11-27",
+  "latest_complete_date": "2026-12-01",
+  "previous_complete_date": "2026-11-30",
   "coverage_start": "2008-01-02",
   "industry_coverage_start": "2016-01-04",
-  "complete_archive_days": 4595,
-  "industry_archive_days": 2649,
+  "complete_archive_days": 4596,
+  "industry_archive_days": 2650,
   "overview": [
     {
-      "latest_date": "2026-11-30",
-      "turnover_total_yi": 23234.2507173205,
-      "crowding": 0.46743322135192944,
-      "crowding_change": 0.018850205421116872,
-      "crowding_percentile": 0.9499455930359086,
+      "latest_date": "2026-12-01",
+      "turnover_total_yi": 18993.7755965337,
+      "crowding": 0.45942666265724486,
+      "crowding_change": -0.008006558694684585,
+      "crowding_percentile": 0.9401653611836379,
       "covered_stocks": 5224,
-      "archive_days": 4595
+      "archive_days": 4596
     }
   ],
   "index_latest": [
     {
       "index": "上证指数",
-      "level": 3674.4922,
-      "daily_return": 0.01885641173010799,
-      "previous_level": 3606.4868
+      "level": 3653.2225,
+      "daily_return": -0.005788473302515196,
+      "previous_level": 3674.4922
     },
     {
       "index": "沪深300",
-      "level": 4114.3166,
-      "daily_return": 0.012614273366109874,
-      "previous_level": 4063.064
+      "level": 4082.2679,
+      "daily_return": -0.007789556107568485,
+      "previous_level": 4114.3166
     },
     {
       "index": "创业板指",
-      "level": 2542.1816,
-      "daily_return": 0.04018769832276181,
-      "previous_level": 2443.9643
+      "level": 2469.0919,
+      "daily_return": -0.028750778465236326,
+      "previous_level": 2542.1816
     },
     {
       "index": "科创50",
-      "level": 1422.0011,
-      "daily_return": 0.05626477432497157,
-      "previous_level": 1346.2544
+      "level": 1371.6805,
+      "daily_return": -0.03538717375113143,
+      "previous_level": 1422.0011
     }
   ],
   "index_trend": [
     {
-      "date": "2026-08-31",
-      "index": "上证指数",
-      "level": 3986.298,
-      "indexed_value": 100.0
-    },
-    {
       "date": "2026-09-01",
       "index": "上证指数",
       "level": 3979.8877,
-      "indexed_value": 99.83919165100052
+      "indexed_value": 100.0
     },
     {
       "date": "2026-09-02",
       "index": "上证指数",
       "level": 3941.3862,
-      "indexed_value": 98.87334564550869
+      "indexed_value": 99.03259833185744
     },
     {
       "date": "2026-09-03",
       "index": "上证指数",
       "level": 3942.0879,
-      "indexed_value": 98.89094844389457
+      "indexed_value": 99.05022948260574
     },
     {
       "date": "2026-09-04",
       "index": "上证指数",
       "level": 3930.1164,
-      "indexed_value": 98.59063221063754
+      "indexed_value": 98.74942953792389
     },
     {
       "date": "2026-09-07",
       "index": "上证指数",
       "level": 3932.6992,
-      "indexed_value": 98.65542415544448
+      "indexed_value": 98.81432584140501
     },
     {
       "date": "2026-09-08",
       "index": "上证指数",
       "level": 3940.5509,
-      "indexed_value": 98.85239136662639
+      "indexed_value": 99.0116103024716
     },
     {
       "date": "2026-09-09",
       "index": "上证指数",
       "level": 3951.5068,
-      "indexed_value": 99.12723032748681
+      "indexed_value": 99.28689193918713
     },
     {
       "date": "2026-09-10",
       "index": "上证指数",
       "level": 3934.4036,
-      "indexed_value": 98.69818061770596
+      "indexed_value": 98.85715117037095
     },
     {
       "date": "2026-09-11",
       "index": "上证指数",
       "level": 3888.1106,
-      "indexed_value": 97.53687757413019
+      "indexed_value": 97.69397764665571
     },
     {
       "date": "2026-09-14",
       "index": "上证指数",
       "level": 3885.3328,
-      "indexed_value": 97.46719387261064
+      "indexed_value": 97.62418170743862
     },
     {
       "date": "2026-09-15",
       "index": "上证指数",
       "level": 3864.2794,
-      "indexed_value": 96.93904971479805
+      "indexed_value": 97.0951868817806
     },
     {
       "date": "2026-09-16",
       "index": "上证指数",
       "level": 3891.6005,
-      "indexed_value": 97.62442496772695
+      "indexed_value": 97.781666050527
     },
     {
       "date": "2026-09-17",
       "index": "上证指数",
       "level": 3875.6044,
-      "indexed_value": 97.22314789310785
+      "indexed_value": 97.3797426495225
     },
     {
       "date": "2026-09-18",
       "index": "上证指数",
       "level": 3911.8714,
-      "indexed_value": 98.13293938385942
+      "indexed_value": 98.29099951739843
     },
     {
       "date": "2026-09-21",
       "index": "上证指数",
       "level": 3949.9068,
-      "indexed_value": 99.08709283651149
+      "indexed_value": 99.2466897998152
     },
     {
       "date": "2026-09-22",
       "index": "上证指数",
       "level": 3952.128,
-      "indexed_value": 99.14281370835799
+      "indexed_value": 99.30250041979828
     },
     {
       "date": "2026-09-23",
       "index": "上证指数",
       "level": 3936.5199,
-      "indexed_value": 98.75126997530039
+      "indexed_value": 98.91032603759146
     },
     {
       "date": "2026-09-24",
       "index": "上证指数",
       "level": 3888.3738,
-      "indexed_value": 97.54348019139563
+      "indexed_value": 97.70059089858239
     },
     {
       "date": "2026-09-28",
       "index": "上证指数",
       "level": 3823.6206,
-      "indexed_value": 95.91908582850556
+      "indexed_value": 96.07358016659616
     },
     {
       "date": "2026-09-29",
       "index": "上证指数",
       "level": 3830.4513,
-      "indexed_value": 96.09044030325883
+      "indexed_value": 96.24521063747603
     },
     {
       "date": "2026-09-30",
       "index": "上证指数",
       "level": 3842.1946,
-      "indexed_value": 96.38503192686548
+      "indexed_value": 96.54027675202995
     },
     {
       "date": "2026-10-08",
       "index": "上证指数",
       "level": 3811.9043,
-      "indexed_value": 95.62517152505909
+      "indexed_value": 95.77919246314413
     },
     {
       "date": "2026-10-09",
       "index": "上证指数",
       "level": 3813.7913,
-      "indexed_value": 95.67250867847812
+      "indexed_value": 95.82660586126588
     },
     {
       "date": "2026-10-12",
       "index": "上证指数",
       "level": 3797.2424,
-      "indexed_value": 95.25736410072705
+      "indexed_value": 95.41079262110837
     },
     {
       "date": "2026-10-13",
       "index": "上证指数",
       "level": 3800.8644,
-      "indexed_value": 95.34822534592247
+      "indexed_value": 95.50180021411157
     },
     {
       "date": "2026-10-14",
       "index": "上证指数",
       "level": 3767.2271,
-      "indexed_value": 94.50440233018205
+      "indexed_value": 94.6566180749271
     },
     {
       "date": "2026-10-15",
       "index": "上证指数",
       "level": 3707.476,
-      "indexed_value": 93.0054903070468
+      "indexed_value": 93.15529179378605
     },
     {
       "date": "2026-10-16",
       "index": "上证指数",
       "level": 3716.2842,
-      "indexed_value": 93.2264522120524
+      "indexed_value": 93.37660959629589
     },
     {
       "date": "2026-10-19",
       "index": "上证指数",
       "level": 3730.92,
-      "indexed_value": 93.59360489356291
+      "indexed_value": 93.74435364093313
     },
     {
       "date": "2026-10-20",
       "index": "上证指数",
       "level": 3735.3704,
-      "indexed_value": 93.7052473247108
+      "indexed_value": 93.85617589159612
     },
     {
       "date": "2026-10-21",
       "index": "上证指数",
       "level": 3713.0277,
-      "indexed_value": 93.14475987495166
+      "indexed_value": 93.29478567950548
     },
     {
       "date": "2026-10-22",
       "index": "上证指数",
       "level": 3658.0256,
-      "indexed_value": 91.76498094221756
+      "indexed_value": 91.91278437328772
     },
     {
       "date": "2026-10-23",
       "index": "上证指数",
       "level": 3690.4753,
-      "indexed_value": 92.57901190528155
+      "indexed_value": 92.72812647452339
     },
     {
       "date": "2026-10-26",
       "index": "上证指数",
       "level": 3697.5199,
-      "indexed_value": 92.75573226085957
+      "indexed_value": 92.90513146891053
     },
     {
       "date": "2026-10-27",
       "index": "上证指数",
       "level": 3648.301,
-      "indexed_value": 91.52103028925585
+      "indexed_value": 91.66844079545258
     },
     {
       "date": "2026-10-28",
       "index": "上证指数",
       "level": 3681.4691,
-      "indexed_value": 92.35308298576774
+      "indexed_value": 92.50183365726625
     },
     {
       "date": "2026-10-29",
       "index": "上证指数",
       "level": 3651.4337,
-      "indexed_value": 91.59961698799238
+      "indexed_value": 91.7471540717091
     },
     {
       "date": "2026-10-30",
       "index": "上证指数",
       "level": 3599.0166,
-      "indexed_value": 90.28468518911532
+      "indexed_value": 90.4301043469141
     },
     {
       "date": "2026-11-02",
       "index": "上证指数",
       "level": 3638.031,
-      "indexed_value": 91.2633977690579
+      "indexed_value": 91.41039331335907
     },
     {
       "date": "2026-11-03",
       "index": "上证指数",
       "level": 3608.0976,
-      "indexed_value": 90.51249053633221
+      "indexed_value": 90.65827661418687
     },
     {
       "date": "2026-11-04",
       "index": "上证指数",
       "level": 3686.1725,
-      "indexed_value": 92.47107215767613
+      "indexed_value": 92.62001287121745
     },
     {
       "date": "2026-11-05",
       "index": "上证指数",
       "level": 3689.9109,
-      "indexed_value": 92.56485340534
+      "indexed_value": 92.71394516985994
     },
     {
       "date": "2026-11-06",
       "index": "上证指数",
       "level": 3649.1774,
-      "indexed_value": 91.54301559993759
+      "indexed_value": 91.69046151729357
     },
     {
       "date": "2026-11-09",
       "index": "上证指数",
       "level": 3660.7917,
-      "indexed_value": 91.83437113833438
+      "indexed_value": 91.98228633436064
     },
     {
       "date": "2026-11-10",
       "index": "上证指数",
       "level": 3663.7235,
-      "indexed_value": 91.9079180733603
+      "indexed_value": 92.05595172949226
     },
     {
       "date": "2026-11-11",
       "index": "上证指数",
       "level": 3680.6428,
-      "indexed_value": 92.33235448027219
+      "indexed_value": 92.48107176491438
     },
     {
       "date": "2026-11-12",
       "index": "上证指数",
       "level": 3655.8295,
-      "indexed_value": 91.70988972726073
+      "indexed_value": 91.85760442436603
     },
     {
       "date": "2026-11-13",
       "index": "上证指数",
       "level": 3634.353,
-      "indexed_value": 91.17113171167837
+      "indexed_value": 91.31797864547787
     },
     {
       "date": "2026-11-16",
       "index": "上证指数",
       "level": 3602.5698,
-      "indexed_value": 90.3738205221988
+      "indexed_value": 90.51938324792431
     },
     {
       "date": "2026-11-17",
       "index": "上证指数",
       "level": 3584.5794,
-      "indexed_value": 89.92251457367212
+      "indexed_value": 90.06735039282641
     },
     {
       "date": "2026-11-18",
       "index": "上证指数",
       "level": 3587.8317,
-      "indexed_value": 90.00410154985904
+      "indexed_value": 90.14906877900097
     },
     {
       "date": "2026-11-19",
       "index": "上证指数",
       "level": 3577.6174,
-      "indexed_value": 89.7478663160657
+      "indexed_value": 89.89242083388433
     },
     {
       "date": "2026-11-20",
       "index": "上证指数",
       "level": 3533.7929,
-      "indexed_value": 88.6484878952853
+      "indexed_value": 88.79127167331882
     },
     {
       "date": "2026-11-23",
       "index": "上证指数",
       "level": 3538.948,
-      "indexed_value": 88.77780838261465
+      "indexed_value": 88.92080045374144
     },
     {
       "date": "2026-11-24",
       "index": "上证指数",
       "level": 3548.3694,
-      "indexed_value": 89.01415298103655
+      "indexed_value": 89.15752572616559
     },
     {
       "date": "2026-11-25",
       "index": "上证指数",
       "level": 3476.4697,
-      "indexed_value": 87.21048200611195
+      "indexed_value": 87.35094962604096
     },
     {
       "date": "2026-11-26",
       "index": "上证指数",
       "level": 3476.8816,
-      "indexed_value": 87.22081490144491
+      "indexed_value": 87.36129916429552
     },
     {
       "date": "2026-11-27",
       "index": "上证指数",
       "level": 3606.4868,
-      "indexed_value": 90.4720821172928
+      "indexed_value": 90.6178031103742
     },
     {
       "date": "2026-11-30",
       "index": "上证指数",
       "level": 3674.4922,
-      "indexed_value": 92.17806094777661
+      "indexed_value": 92.32652971590127
     },
     {
-      "date": "2026-08-31",
-      "index": "沪深300",
-      "level": 4625.0862,
-      "indexed_value": 100.0
+      "date": "2026-12-01",
+      "index": "上证指数",
+      "level": 3653.2225,
+      "indexed_value": 91.7921000635269
     },
     {
       "date": "2026-09-01",
       "index": "沪深300",
       "level": 4611.4394,
-      "indexed_value": 99.70493955334283
+      "indexed_value": 100.0
     },
     {
       "date": "2026-09-02",
       "index": "沪深300",
       "level": 4547.9559,
-      "indexed_value": 98.33234891924826
+      "indexed_value": 98.62334740862039
     },
     {
       "date": "2026-09-03",
       "index": "沪深300",
       "level": 4552.5784,
-      "indexed_value": 98.4322930024526
+      "indexed_value": 98.72358725997788
     },
     {
       "date": "2026-09-04",
       "index": "沪深300",
       "level": 4548.0499,
-      "indexed_value": 98.33438131380125
+      "indexed_value": 98.62538581771236
     },
     {
       "date": "2026-09-07",
       "index": "沪深300",
       "level": 4575.0245,
-      "indexed_value": 98.91760503836664
+      "indexed_value": 99.21033549741541
     },
     {
       "date": "2026-09-08",
       "index": "沪深300",
       "level": 4558.7371,
-      "indexed_value": 98.5654516017453
+      "indexed_value": 98.85713992034678
     },
     {
       "date": "2026-09-09",
       "index": "沪深300",
       "level": 4572.5995,
-      "indexed_value": 98.86517358314318
+      "indexed_value": 99.15774887988337
     },
     {
       "date": "2026-09-10",
       "index": "沪深300",
       "level": 4548.3898,
-      "indexed_value": 98.34173036602
+      "indexed_value": 98.63275661824808
     },
     {
       "date": "2026-09-11",
       "index": "沪深300",
       "level": 4510.1554,
-      "indexed_value": 97.51505604371222
+      "indexed_value": 97.80363588861212
     },
     {
       "date": "2026-09-14",
       "index": "沪深300",
       "level": 4480.0821,
-      "indexed_value": 96.86483464891961
+      "indexed_value": 97.15149027004452
     },
     {
       "date": "2026-09-15",
       "index": "沪深300",
       "level": 4450.0402,
-      "indexed_value": 96.21529216039262
+      "indexed_value": 96.50002556685446
     },
     {
       "date": "2026-09-16",
       "index": "沪深300",
       "level": 4480.2683,
-      "indexed_value": 96.86886051983204
+      "indexed_value": 97.15552805486286
     },
     {
       "date": "2026-09-17",
       "index": "沪深300",
       "level": 4460.1557,
-      "indexed_value": 96.4340015976351
+      "indexed_value": 96.71938223887318
     },
     {
       "date": "2026-09-18",
       "index": "沪深300",
       "level": 4507.3926,
-      "indexed_value": 97.45532094082917
+      "indexed_value": 97.74372400947088
     },
     {
       "date": "2026-09-21",
       "index": "沪深300",
       "level": 4539.5654,
-      "indexed_value": 98.15093608417506
+      "indexed_value": 98.44139771195954
     },
     {
       "date": "2026-09-22",
       "index": "沪深300",
       "level": 4544.5875,
-      "indexed_value": 98.25952000635144
+      "indexed_value": 98.55030297047814
     },
     {
       "date": "2026-09-23",
       "index": "沪深300",
       "level": 4517.2785,
-      "indexed_value": 97.66906614626988
+      "indexed_value": 97.95810175885646
     },
     {
       "date": "2026-09-24",
       "index": "沪深300",
       "level": 4439.1443,
-      "indexed_value": 95.97970952411656
+      "indexed_value": 96.26374576233182
     },
     {
       "date": "2026-09-28",
       "index": "沪深300",
       "level": 4340.755,
-      "indexed_value": 93.8524129561088
+      "indexed_value": 94.13015380837489
     },
     {
       "date": "2026-09-29",
       "index": "沪深300",
       "level": 4345.2088,
-      "indexed_value": 93.94870953972708
+      "indexed_value": 94.22673536596838
     },
     {
       "date": "2026-09-30",
       "index": "沪深300",
       "level": 4357.6155,
-      "indexed_value": 94.21695751313781
+      "indexed_value": 94.49577717534355
     },
     {
       "date": "2026-10-08",
       "index": "沪深300",
       "level": 4310.2765,
-      "indexed_value": 93.19343064351968
+      "indexed_value": 93.46922134550873
     },
     {
       "date": "2026-10-09",
       "index": "沪深300",
       "level": 4317.2549,
-      "indexed_value": 93.34431215573885
+      "indexed_value": 93.62054936686363
     },
     {
       "date": "2026-10-12",
       "index": "沪深300",
       "level": 4287.9798,
-      "indexed_value": 92.71134881767176
+      "indexed_value": 92.98571287741524
     },
     {
       "date": "2026-10-13",
       "index": "沪深300",
       "level": 4275.68,
-      "indexed_value": 92.4454121525346
+      "indexed_value": 92.71898921625208
     },
     {
       "date": "2026-10-14",
       "index": "沪深300",
       "level": 4217.6801,
-      "indexed_value": 91.19138363302288
+      "indexed_value": 91.46124960462451
     },
     {
       "date": "2026-10-15",
       "index": "沪深300",
       "level": 4166.0124,
-      "indexed_value": 90.07426499423946
+      "indexed_value": 90.34082503610476
     },
     {
       "date": "2026-10-16",
       "index": "沪深300",
       "level": 4170.6131,
-      "indexed_value": 90.17373773487724
+      "indexed_value": 90.44059215003453
     },
     {
       "date": "2026-10-19",
       "index": "沪深300",
       "level": 4174.5349,
-      "indexed_value": 90.25853183017432
+      "indexed_value": 90.52563717957564
     },
     {
       "date": "2026-10-20",
       "index": "沪深300",
       "level": 4152.1076,
-      "indexed_value": 89.77362627317088
+      "indexed_value": 90.0392966239565
     },
     {
       "date": "2026-10-21",
       "index": "沪深300",
       "level": 4111.9325,
-      "indexed_value": 88.90499165183127
+      "indexed_value": 89.16809142065273
     },
     {
       "date": "2026-10-22",
       "index": "沪深300",
       "level": 4036.2966,
-      "indexed_value": 87.26965132022838
+      "indexed_value": 87.52791156704781
     },
     {
       "date": "2026-10-23",
       "index": "沪深300",
       "level": 4105.3286,
-      "indexed_value": 88.7622072859961
+      "indexed_value": 89.02488450786103
     },
     {
       "date": "2026-10-26",
       "index": "沪深300",
       "level": 4103.5432,
-      "indexed_value": 88.72360476222045
+      "indexed_value": 88.9861677462356
     },
     {
       "date": "2026-10-27",
       "index": "沪深300",
       "level": 4049.5516,
-      "indexed_value": 87.55624057341893
+      "indexed_value": 87.8153489342178
     },
     {
       "date": "2026-10-28",
       "index": "沪深300",
       "level": 4083.8702,
-      "indexed_value": 88.29825052774152
+      "indexed_value": 88.55955474553129
     },
     {
       "date": "2026-10-29",
       "index": "沪深300",
       "level": 4041.8376,
-      "indexed_value": 87.38945449276167
+      "indexed_value": 87.64806927745813
     },
     {
       "date": "2026-10-30",
       "index": "沪深300",
       "level": 3985.501,
-      "indexed_value": 86.17138854622863
+      "indexed_value": 86.42639866415679
     },
     {
       "date": "2026-11-02",
       "index": "沪深300",
       "level": 4016.9179,
-      "indexed_value": 86.8506602103978
+      "indexed_value": 87.10768052161761
     },
     {
       "date": "2026-11-03",
       "index": "沪深300",
       "level": 4008.8748,
-      "indexed_value": 86.6767585866832
+      "indexed_value": 86.93326426451576
     },
     {
       "date": "2026-11-04",
       "index": "沪深300",
       "level": 4101.335,
-      "indexed_value": 88.67586078720004
+      "indexed_value": 88.93828248073692
     },
     {
       "date": "2026-11-05",
       "index": "沪深300",
       "level": 4113.4112,
-      "indexed_value": 88.93696294784732
+      "indexed_value": 89.20015733048557
     },
     {
       "date": "2026-11-06",
       "index": "沪深300",
       "level": 4054.2769,
-      "indexed_value": 87.65840731790037
+      "indexed_value": 87.91781802445458
     },
     {
       "date": "2026-11-09",
       "index": "沪深300",
       "level": 4056.1081,
-      "indexed_value": 87.69800009349015
+      "indexed_value": 87.95752796838228
     },
     {
       "date": "2026-11-10",
       "index": "沪深300",
       "level": 4059.1105,
-      "indexed_value": 87.76291564036147
+      "indexed_value": 88.02263562218772
     },
     {
       "date": "2026-11-11",
       "index": "沪深300",
       "level": 4075.7093,
-      "indexed_value": 88.12180192447008
+      "indexed_value": 88.38258397150356
     },
     {
       "date": "2026-11-12",
       "index": "沪深300",
       "level": 4043.9254,
-      "indexed_value": 87.43459527305676
+      "indexed_value": 87.69334364450285
     },
     {
       "date": "2026-11-13",
       "index": "沪深300",
       "level": 4016.2897,
-      "indexed_value": 86.83707776084259
+      "indexed_value": 87.09405787702642
     },
     {
       "date": "2026-11-16",
       "index": "沪深300",
       "level": 3979.8035,
-      "indexed_value": 86.04820165297676
+      "indexed_value": 86.30284721946036
     },
     {
       "date": "2026-11-17",
       "index": "沪深300",
       "level": 3976.4629,
-      "indexed_value": 85.9759738099584
+      "indexed_value": 86.23040562996447
     },
     {
       "date": "2026-11-18",
       "index": "沪深300",
       "level": 3983.7667,
-      "indexed_value": 86.1338908667259
+      "indexed_value": 86.38879001641006
     },
     {
       "date": "2026-11-19",
       "index": "沪深300",
       "level": 3984.8399,
-      "indexed_value": 86.15709475857986
+      "indexed_value": 86.4120625763834
     },
     {
       "date": "2026-11-20",
       "index": "沪深300",
       "level": 3954.565,
-      "indexed_value": 85.50251452610766
+      "indexed_value": 85.75554522086965
     },
     {
       "date": "2026-11-23",
       "index": "沪深300",
       "level": 3958.2938,
-      "indexed_value": 85.5831357262055
+      "indexed_value": 85.8364050062113
     },
     {
       "date": "2026-11-24",
       "index": "沪深300",
       "level": 3963.8232,
-      "indexed_value": 85.70268809260247
+      "indexed_value": 85.95631116826559
     },
     {
       "date": "2026-11-25",
       "index": "沪深300",
       "level": 3898.2356,
-      "indexed_value": 84.28460425234886
+      "indexed_value": 84.53403074103066
     },
     {
       "date": "2026-11-26",
       "index": "沪深300",
       "level": 3900.5483,
-      "indexed_value": 84.33460764471806
+      "indexed_value": 84.5841821102539
     },
     {
       "date": "2026-11-27",
       "index": "沪深300",
       "level": 4063.064,
-      "indexed_value": 87.84839512828971
+      "indexed_value": 88.10836807266729
     },
     {
       "date": "2026-11-30",
       "index": "沪深300",
       "level": 4114.3166,
-      "indexed_value": 88.956538799212
+      "indexed_value": 89.21979111337774
     },
     {
-      "date": "2026-08-31",
-      "index": "创业板指",
-      "level": 3438.6813,
-      "indexed_value": 100.0
+      "date": "2026-12-01",
+      "index": "沪深300",
+      "level": 4082.2679,
+      "indexed_value": 88.52480854459455
     },
     {
       "date": "2026-09-01",
       "index": "创业板指",
       "level": 3393.4296,
-      "indexed_value": 98.68403914023669
+      "indexed_value": 100.0
     },
     {
       "date": "2026-09-02",
       "index": "创业板指",
       "level": 3312.2432,
-      "indexed_value": 96.32306430956541
+      "indexed_value": 97.60754134990748
     },
     {
       "date": "2026-09-03",
       "index": "创业板指",
       "level": 3312.5411,
-      "indexed_value": 96.33172751426542
+      "indexed_value": 97.61632007924962
     },
     {
       "date": "2026-09-04",
       "index": "创业板指",
       "level": 3286.5457,
-      "indexed_value": 95.57575748587111
+      "indexed_value": 96.85026912006663
     },
     {
       "date": "2026-09-07",
       "index": "创业板指",
       "level": 3398.6812,
-      "indexed_value": 98.83676047559278
+      "indexed_value": 100.15475788859743
     },
     {
       "date": "2026-09-08",
       "index": "创业板指",
       "level": 3359.7155,
-      "indexed_value": 97.70360225008348
+      "indexed_value": 99.00648889253515
     },
     {
       "date": "2026-09-09",
       "index": "创业板指",
       "level": 3354.969,
-      "indexed_value": 97.56556968509992
+      "indexed_value": 98.86661565043224
     },
     {
       "date": "2026-09-10",
       "index": "创业板指",
       "level": 3338.4224,
-      "indexed_value": 97.0843794102117
+      "indexed_value": 98.37900865837912
     },
     {
       "date": "2026-09-11",
       "index": "创业板指",
       "level": 3322.0389,
-      "indexed_value": 96.6079322326265
+      "indexed_value": 97.89620801327365
     },
     {
       "date": "2026-09-14",
       "index": "创业板指",
       "level": 3285.5829,
-      "indexed_value": 95.54775838051638
+      "indexed_value": 96.82189664403234
     },
     {
       "date": "2026-09-15",
       "index": "创业板指",
       "level": 3247.9177,
-      "indexed_value": 94.45241988549505
+      "indexed_value": 95.71195170808907
     },
     {
       "date": "2026-09-16",
       "index": "创业板指",
       "level": 3311.4742,
-      "indexed_value": 96.30070108561675
+      "indexed_value": 97.58487991028309
     },
     {
       "date": "2026-09-17",
       "index": "创业板指",
       "level": 3298.3101,
-      "indexed_value": 95.91787700709571
+      "indexed_value": 97.19695083699395
     },
     {
       "date": "2026-09-18",
       "index": "创业板指",
       "level": 3372.6763,
-      "indexed_value": 98.08051417850209
+      "indexed_value": 99.38842697664924
     },
     {
       "date": "2026-09-21",
       "index": "创业板指",
       "level": 3399.5899,
-      "indexed_value": 98.86318630342392
+      "indexed_value": 100.18153610730572
     },
     {
       "date": "2026-09-22",
       "index": "创业板指",
       "level": 3399.9302,
-      "indexed_value": 98.87308253893723
+      "indexed_value": 100.19156431004197
     },
     {
       "date": "2026-09-23",
       "index": "创业板指",
       "level": 3379.6099,
-      "indexed_value": 98.28214961357425
+      "indexed_value": 99.59275123904146
     },
     {
       "date": "2026-09-24",
       "index": "创业板指",
       "level": 3288.9476,
-      "indexed_value": 95.64560693658932
+      "indexed_value": 96.92105001972047
     },
     {
       "date": "2026-09-28",
       "index": "创业板指",
       "level": 3139.8249,
-      "indexed_value": 91.30898231249287
+      "indexed_value": 92.52659610206736
     },
     {
       "date": "2026-09-29",
       "index": "创业板指",
       "level": 3142.563,
-      "indexed_value": 91.38860876697123
+      "indexed_value": 92.60728438273776
     },
     {
       "date": "2026-09-30",
       "index": "创业板指",
       "level": 3135.2767,
-      "indexed_value": 91.17671649303469
+      "indexed_value": 92.3925665055789
     },
     {
       "date": "2026-10-08",
       "index": "创业板指",
       "level": 3036.6573,
-      "indexed_value": 88.30877406405763
+      "indexed_value": 89.48637979700537
     },
     {
       "date": "2026-10-09",
       "index": "创业板指",
       "level": 3043.3346,
-      "indexed_value": 88.50295606051075
+      "indexed_value": 89.68315122847989
     },
     {
       "date": "2026-10-12",
       "index": "创业板指",
       "level": 2963.8238,
-      "indexed_value": 86.19070921169694
+      "indexed_value": 87.34007035242458
     },
     {
       "date": "2026-10-13",
       "index": "创业板指",
       "level": 2958.3446,
-      "indexed_value": 86.031369059994
+      "indexed_value": 87.17860538494743
     },
     {
       "date": "2026-10-14",
       "index": "创业板指",
       "level": 2866.763,
-      "indexed_value": 83.3680922974746
+      "indexed_value": 84.47981357856959
     },
     {
       "date": "2026-10-15",
       "index": "创业板指",
       "level": 2783.1749,
-      "indexed_value": 80.9372738322682
+      "indexed_value": 82.01657992256565
     },
     {
       "date": "2026-10-16",
       "index": "创业板指",
       "level": 2772.3836,
-      "indexed_value": 80.62345294982701
+      "indexed_value": 81.69857420940751
     },
     {
       "date": "2026-10-19",
       "index": "创业板指",
       "level": 2746.291,
-      "indexed_value": 79.86465625645506
+      "indexed_value": 80.92965889140592
     },
     {
       "date": "2026-10-20",
       "index": "创业板指",
       "level": 2739.2031,
-      "indexed_value": 79.65853363613546
+      "indexed_value": 80.72078760673274
     },
     {
       "date": "2026-10-21",
       "index": "创业板指",
       "level": 2694.7132,
-      "indexed_value": 78.36472661772989
+      "indexed_value": 79.40972755114767
     },
     {
       "date": "2026-10-22",
       "index": "创业板指",
       "level": 2576.901,
-      "indexed_value": 74.93863999551222
+      "indexed_value": 75.93795374449495
     },
     {
       "date": "2026-10-23",
       "index": "创业板指",
       "level": 2684.0971,
-      "indexed_value": 78.05600071166816
+      "indexed_value": 79.09688475635387
     },
     {
       "date": "2026-10-26",
       "index": "创业板指",
       "level": 2638.2306,
-      "indexed_value": 76.72216090511208
+      "indexed_value": 77.74525807165706
     },
     {
       "date": "2026-10-27",
       "index": "创业板指",
       "level": 2548.1486,
-      "indexed_value": 74.10249388333835
+      "indexed_value": 75.09065754598238
     },
     {
       "date": "2026-10-28",
       "index": "创业板指",
       "level": 2634.76,
-      "indexed_value": 76.62123268009746
+      "indexed_value": 77.64298395935486
     },
     {
       "date": "2026-10-29",
       "index": "创业板指",
       "level": 2517.5882,
-      "indexed_value": 73.21376947610702
+      "indexed_value": 74.19008191594723
     },
     {
       "date": "2026-10-30",
       "index": "创业板指",
       "level": 2413.6291,
-      "indexed_value": 70.19054368312644
+      "indexed_value": 71.12654112523802
     },
     {
       "date": "2026-11-02",
       "index": "创业板指",
       "level": 2458.6984,
-      "indexed_value": 71.50120018391934
+      "indexed_value": 72.4546753526285
     },
     {
       "date": "2026-11-03",
       "index": "创业板指",
       "level": 2391.6518,
-      "indexed_value": 69.55142368093257
+      "indexed_value": 70.47889839824583
     },
     {
       "date": "2026-11-04",
       "index": "创业板指",
       "level": 2544.73,
-      "indexed_value": 74.00307786592494
+      "indexed_value": 74.98991580671071
     },
     {
       "date": "2026-11-05",
       "index": "创业板指",
       "level": 2566.803,
-      "indexed_value": 74.64498091172334
+      "indexed_value": 75.64037868945329
     },
     {
       "date": "2026-11-06",
       "index": "创业板指",
       "level": 2465.232,
-      "indexed_value": 71.69120325282834
+      "indexed_value": 72.64721213017062
     },
     {
       "date": "2026-11-09",
       "index": "创业板指",
       "level": 2458.5623,
-      "indexed_value": 71.49724227133233
+      "indexed_value": 72.45066466090825
     },
     {
       "date": "2026-11-10",
       "index": "创业板指",
       "level": 2494.3974,
-      "indexed_value": 72.53935978306568
+      "indexed_value": 73.50667890679094
     },
     {
       "date": "2026-11-11",
       "index": "创业板指",
       "level": 2572.0672,
-      "indexed_value": 74.79806866661356
+      "indexed_value": 75.79550788382349
     },
     {
       "date": "2026-11-12",
       "index": "创业板指",
       "level": 2509.4292,
-      "indexed_value": 72.97649828729402
+      "indexed_value": 73.94964669371659
     },
     {
       "date": "2026-11-13",
       "index": "创业板指",
       "level": 2426.0845,
-      "indexed_value": 70.55275811689789
+      "indexed_value": 71.49358572224395
     },
     {
       "date": "2026-11-16",
       "index": "创业板指",
       "level": 2320.0199,
-      "indexed_value": 67.46830245652599
+      "indexed_value": 68.36799855815485
     },
     {
       "date": "2026-11-17",
       "index": "创业板指",
       "level": 2292.2037,
-      "indexed_value": 66.65938189735698
+      "indexed_value": 67.54829096793404
     },
     {
       "date": "2026-11-18",
       "index": "创业板指",
       "level": 2311.6208,
-      "indexed_value": 67.22404893992356
+      "indexed_value": 68.12048789814294
     },
     {
       "date": "2026-11-19",
       "index": "创业板指",
       "level": 2293.3416,
-      "indexed_value": 66.69247307099964
+      "indexed_value": 67.58182341546146
     },
     {
       "date": "2026-11-20",
       "index": "创业板指",
       "level": 2212.1274,
-      "indexed_value": 64.33068979088
+      "indexed_value": 65.18854553517185
     },
     {
       "date": "2026-11-23",
       "index": "创业板指",
       "level": 2280.2043,
-      "indexed_value": 66.31042836101152
+      "indexed_value": 67.19468410365725
     },
     {
       "date": "2026-11-24",
       "index": "创业板指",
       "level": 2278.9942,
-      "indexed_value": 66.27523754527644
+      "indexed_value": 67.15902401511438
     },
     {
       "date": "2026-11-25",
       "index": "创业板指",
       "level": 2183.5837,
-      "indexed_value": 63.50061286575176
+      "indexed_value": 64.34739945687986
     },
     {
       "date": "2026-11-26",
       "index": "创业板指",
       "level": 2189.8234,
-      "indexed_value": 63.68206905362239
+      "indexed_value": 64.53127537992832
     },
     {
       "date": "2026-11-27",
       "index": "创业板指",
       "level": 2443.9643,
-      "indexed_value": 71.07271906820792
+      "indexed_value": 72.02048040130256
     },
     {
       "date": "2026-11-30",
       "index": "创业板指",
       "level": 2542.1816,
-      "indexed_value": 73.92896806109947
+      "indexed_value": 74.9148177407305
     },
     {
-      "date": "2026-08-31",
-      "index": "科创50",
-      "level": 1684.3873,
-      "indexed_value": 100.0
+      "date": "2026-12-01",
+      "index": "创业板指",
+      "level": 2469.0919,
+      "indexed_value": 72.7609584121032
     },
     {
       "date": "2026-09-01",
       "index": "科创50",
       "level": 1647.5349,
-      "indexed_value": 97.8121183886865
+      "indexed_value": 100.0
     },
     {
       "date": "2026-09-02",
       "index": "科创50",
       "level": 1617.5967,
-      "indexed_value": 96.0347243178573
+      "indexed_value": 98.18284881248948
     },
     {
       "date": "2026-09-03",
       "index": "科创50",
       "level": 1611.1652,
-      "indexed_value": 95.6528940820202
+      "indexed_value": 97.79247771928836
     },
     {
       "date": "2026-09-04",
       "index": "科创50",
       "level": 1577.3606,
-      "indexed_value": 93.64595660392357
+      "indexed_value": 95.74064865029565
     },
     {
       "date": "2026-09-07",
       "index": "科创50",
       "level": 1615.5305,
-      "indexed_value": 95.91205656798766
+      "indexed_value": 98.05743720512385
     },
     {
       "date": "2026-09-08",
       "index": "科创50",
       "level": 1590.9954,
-      "indexed_value": 94.45543789127358
+      "indexed_value": 96.56823658181686
     },
     {
       "date": "2026-09-09",
       "index": "科创50",
       "level": 1580.0588,
-      "indexed_value": 93.80614541560601
+      "indexed_value": 95.90442059831327
     },
     {
       "date": "2026-09-10",
       "index": "科创50",
       "level": 1569.2182,
-      "indexed_value": 93.1625523417328
+      "indexed_value": 95.24643150199731
     },
     {
       "date": "2026-09-11",
       "index": "科创50",
       "level": 1553.394,
-      "indexed_value": 92.22308907221041
+      "indexed_value": 94.28595412455299
     },
     {
       "date": "2026-09-14",
       "index": "科创50",
       "level": 1528.2661,
-      "indexed_value": 90.73127658941623
+      "indexed_value": 92.76077247286233
     },
     {
       "date": "2026-09-15",
       "index": "科创50",
       "level": 1551.9581,
-      "indexed_value": 92.1378414572468
+      "indexed_value": 94.1987996733787
     },
     {
       "date": "2026-09-16",
       "index": "科创50",
       "level": 1616.1856,
-      "indexed_value": 95.95094904835723
+      "indexed_value": 98.09719964050534
     },
     {
       "date": "2026-09-17",
       "index": "科创50",
       "level": 1606.2869,
-      "indexed_value": 95.3632754177142
+      "indexed_value": 97.49638080504394
     },
     {
       "date": "2026-09-18",
       "index": "科创50",
       "level": 1652.631,
-      "indexed_value": 98.11466757081342
+      "indexed_value": 100.30931666455139
     },
     {
       "date": "2026-09-21",
       "index": "科创50",
       "level": 1657.4846,
-      "indexed_value": 98.40281982653276
+      "indexed_value": 100.60391436927982
     },
     {
       "date": "2026-09-22",
       "index": "科创50",
       "level": 1665.0418,
-      "indexed_value": 98.85148148528548
+      "indexed_value": 101.06261178443017
     },
     {
       "date": "2026-09-23",
       "index": "科创50",
       "level": 1660.8542,
-      "indexed_value": 98.60286882951445
+      "indexed_value": 100.80843810956598
     },
     {
       "date": "2026-09-24",
       "index": "科创50",
       "level": 1621.872,
-      "indexed_value": 96.28854361464253
+      "indexed_value": 98.44234559158656
     },
     {
       "date": "2026-09-28",
       "index": "科创50",
       "level": 1555.9804,
-      "indexed_value": 92.37664045555317
+      "indexed_value": 94.44294017686666
     },
     {
       "date": "2026-09-29",
       "index": "科创50",
       "level": 1569.3384,
-      "indexed_value": 93.16968846772949
+      "indexed_value": 95.25372725033017
     },
     {
       "date": "2026-09-30",
       "index": "科创50",
       "level": 1530.0057,
-      "indexed_value": 90.83455449943133
+      "indexed_value": 92.86636052444169
     },
     {
       "date": "2026-10-08",
       "index": "科创50",
       "level": 1456.3239,
-      "indexed_value": 86.46015675848423
+      "indexed_value": 88.39411535379311
     },
     {
       "date": "2026-10-09",
       "index": "科创50",
       "level": 1457.2665,
-      "indexed_value": 86.51611775985249
+      "indexed_value": 88.45132810236674
     },
     {
       "date": "2026-10-12",
       "index": "科创50",
       "level": 1426.7216,
-      "indexed_value": 84.70270465705838
+      "indexed_value": 86.5973522017652
     },
     {
       "date": "2026-10-13",
       "index": "科创50",
       "level": 1427.1775,
-      "indexed_value": 84.72977087870467
+      "indexed_value": 86.62502384623232
     },
     {
       "date": "2026-10-14",
       "index": "科创50",
       "level": 1380.2577,
-      "indexed_value": 81.94420012546996
+      "indexed_value": 83.7771448726215
     },
     {
       "date": "2026-10-15",
       "index": "科创50",
       "level": 1359.5214,
-      "indexed_value": 80.7131115272598
+      "indexed_value": 82.51851903106878
     },
     {
       "date": "2026-10-16",
       "index": "科创50",
       "level": 1358.647,
-      "indexed_value": 80.66119947591625
+      "indexed_value": 82.46544580026801
     },
     {
       "date": "2026-10-19",
       "index": "科创50",
       "level": 1329.19,
-      "indexed_value": 78.91237365658124
+      "indexed_value": 80.67750188478556
     },
     {
       "date": "2026-10-20",
       "index": "科创50",
       "level": 1342.4243,
-      "indexed_value": 79.69807775207043
+      "indexed_value": 81.48078077132082
     },
     {
       "date": "2026-10-21",
       "index": "科创50",
       "level": 1343.2818,
-      "indexed_value": 79.74898647122309
+      "indexed_value": 81.5328282271896
     },
     {
       "date": "2026-10-22",
       "index": "科创50",
       "level": 1305.8731,
-      "indexed_value": 77.5280780138867
+      "indexed_value": 79.26224203202008
     },
     {
       "date": "2026-10-23",
       "index": "科创50",
       "level": 1345.5146,
-      "indexed_value": 79.88154505795667
+      "indexed_value": 81.66835191169545
     },
     {
       "date": "2026-10-26",
       "index": "科创50",
       "level": 1315.4984,
-      "indexed_value": 78.09952022316958
+      "indexed_value": 79.846466378345
     },
     {
       "date": "2026-10-27",
       "index": "科创50",
       "level": 1252.2776,
-      "indexed_value": 74.34617917150051
+      "indexed_value": 76.00916982092457
     },
     {
       "date": "2026-10-28",
       "index": "科创50",
       "level": 1282.9312,
-      "indexed_value": 76.16604565945136
+      "indexed_value": 77.86974345733131
     },
     {
       "date": "2026-10-29",
       "index": "科创50",
       "level": 1228.0907,
-      "indexed_value": 72.9102327000447
+      "indexed_value": 74.5411038030211
     },
     {
       "date": "2026-10-30",
       "index": "科创50",
       "level": 1160.8384,
-      "indexed_value": 68.91754645739731
+      "indexed_value": 70.45910833209057
     },
     {
       "date": "2026-11-02",
       "index": "科创50",
       "level": 1196.9363,
-      "indexed_value": 71.06063433273333
+      "indexed_value": 72.65013323845218
     },
     {
       "date": "2026-11-03",
       "index": "科创50",
       "level": 1151.2826,
-      "indexed_value": 68.35023037753847
+      "indexed_value": 69.87910240930253
     },
     {
       "date": "2026-11-04",
       "index": "科创50",
       "level": 1265.4717,
-      "indexed_value": 75.12949664248833
+      "indexed_value": 76.81000869845003
     },
     {
       "date": "2026-11-05",
       "index": "科创50",
       "level": 1286.675,
-      "indexed_value": 76.38831045567726
+      "indexed_value": 78.09697991830097
     },
     {
       "date": "2026-11-06",
       "index": "科创50",
       "level": 1253.1957,
-      "indexed_value": 74.40068563803585
+      "indexed_value": 76.06489549933055
     },
     {
       "date": "2026-11-09",
       "index": "科创50",
       "level": 1256.9574,
-      "indexed_value": 74.62401313522133
+      "indexed_value": 76.29321843197373
     },
     {
       "date": "2026-11-10",
       "index": "科创50",
       "level": 1265.0217,
-      "indexed_value": 75.10278069657733
+      "indexed_value": 76.78269516475797
     },
     {
       "date": "2026-11-11",
       "index": "科创50",
       "level": 1300.3836,
-      "indexed_value": 77.20217315815667
+      "indexed_value": 78.92904726934766
     },
     {
       "date": "2026-11-12",
       "index": "科创50",
       "level": 1309.8367,
-      "indexed_value": 77.76339206547092
+      "indexed_value": 79.50281963677978
     },
     {
       "date": "2026-11-13",
       "index": "科创50",
       "level": 1279.6615,
-      "indexed_value": 75.97192759646192
+      "indexed_value": 77.67128332152478
     },
     {
       "date": "2026-11-16",
       "index": "科创50",
       "level": 1213.6833,
-      "indexed_value": 72.05488310200391
+      "indexed_value": 73.6666215689877
     },
     {
       "date": "2026-11-17",
       "index": "科创50",
       "level": 1221.1859,
-      "indexed_value": 72.50030322598609
+      "indexed_value": 74.12200494205008
     },
     {
       "date": "2026-11-18",
       "index": "科创50",
       "level": 1247.9905,
-      "indexed_value": 74.09165932324471
+      "indexed_value": 75.74895682027739
     },
     {
       "date": "2026-11-19",
       "index": "科创50",
       "level": 1270.7833,
-      "indexed_value": 75.44483979426822
+      "indexed_value": 77.13240551080284
     },
     {
       "date": "2026-11-20",
       "index": "科创50",
       "level": 1231.089,
-      "indexed_value": 73.08823807921134
+      "indexed_value": 74.72309084317425
     },
     {
       "date": "2026-11-23",
       "index": "科创50",
       "level": 1227.8856,
-      "indexed_value": 72.89805616558614
+      "indexed_value": 74.52865490133168
     },
     {
       "date": "2026-11-24",
       "index": "科创50",
       "level": 1250.0922,
-      "indexed_value": 74.2164346644029
+      "indexed_value": 75.87652316196761
     },
     {
       "date": "2026-11-25",
       "index": "科创50",
       "level": 1186.1418,
-      "indexed_value": 70.41977815909678
+      "indexed_value": 71.99494226192114
     },
     {
       "date": "2026-11-26",
       "index": "科创50",
       "level": 1169.9913,
-      "indexed_value": 69.46094286035046
+      "indexed_value": 71.01465953771296
     },
     {
       "date": "2026-11-27",
       "index": "科创50",
       "level": 1346.2544,
-      "indexed_value": 79.92546607303439
+      "indexed_value": 81.71325536108522
     },
     {
       "date": "2026-11-30",
       "index": "科创50",
       "level": 1422.0011,
-      "indexed_value": 84.42245438445184
+      "indexed_value": 86.31083323333544
+    },
+    {
+      "date": "2026-12-01",
+      "index": "科创50",
+      "level": 1371.6805,
+      "indexed_value": 83.25653678110247
     }
   ],
   "market_trend": [
@@ -3304,289 +3304,267 @@
       "covered_stocks": 5224,
       "top_group_stocks": 23234.2507173205,
       "turnover_total_yi": 10860.4606584955
+    },
+    {
+      "date": "2026-12-01",
+      "month_label": "2026-12",
+      "crowding": 0.45942666265724486,
+      "covered_stocks": 5224,
+      "top_group_stocks": 18993.775596533702,
+      "turnover_total_yi": 8726.246933576098
     }
   ],
   "industry_latest": [
     {
       "industry": "电子",
-      "amount_yi": 6923.7352605175,
-      "share": 0.2979969246589925,
-      "share_change": 0.0309278076932204,
-      "history_percentile": 0.984144960362401,
+      "amount_yi": 5349.8157643524,
+      "share": 0.28166152312174964,
+      "share_change": -0.01633540153724289,
+      "history_percentile": 0.9758490566037736,
       "rank": 1
     },
     {
       "industry": "机械设备",
-      "amount_yi": 1987.9480754163,
-      "share": 0.08556110113481469,
-      "share_change": 0.008387536084418709,
-      "history_percentile": 0.951679879199698,
+      "amount_yi": 1603.1773596564,
+      "share": 0.08440540699812073,
+      "share_change": -0.0011556941366939605,
+      "history_percentile": 0.9471698113207547,
       "rank": 2
     },
     {
       "industry": "通信",
-      "amount_yi": 1830.7941450687,
-      "share": 0.07879721052092688,
-      "share_change": 4.553324093423128e-06,
-      "history_percentile": 0.9588523971309928,
+      "amount_yi": 1434.0093030663,
+      "share": 0.07549890730140046,
+      "share_change": -0.0032983032195264134,
+      "history_percentile": 0.9460377358490566,
       "rank": 3
     },
     {
       "industry": "计算机",
-      "amount_yi": 1475.2017297845998,
-      "share": 0.06349254588549641,
-      "share_change": -0.0019422497960320945,
-      "history_percentile": 0.4080785201963005,
+      "amount_yi": 1407.6561991904998,
+      "share": 0.0741114473021042,
+      "share_change": 0.01061890141660779,
+      "history_percentile": 0.5664150943396227,
       "rank": 4
     },
     {
       "industry": "电力设备",
-      "amount_yi": 1473.5390134195002,
-      "share": 0.06342098272706582,
-      "share_change": 0.0003510581383313477,
-      "history_percentile": 0.4899962249905625,
+      "amount_yi": 1071.954075565,
+      "share": 0.0564371243682919,
+      "share_change": -0.006983858358773923,
+      "history_percentile": 0.4226415094339623,
       "rank": 5
     },
     {
       "industry": "医药生物",
-      "amount_yi": 1009.958817016,
-      "share": 0.04346853398905191,
-      "share_change": -0.006563614027441232,
-      "history_percentile": 0.08909022272555682,
+      "amount_yi": 989.1705160244001,
+      "share": 0.052078667087386274,
+      "share_change": 0.00861013309833436,
+      "history_percentile": 0.2211320754716981,
       "rank": 6
     },
     {
-      "industry": "基础化工",
-      "amount_yi": 991.8175682692,
-      "share": 0.042687736322386635,
-      "share_change": -0.0026676676822556047,
-      "history_percentile": 0.1793129482823707,
+      "industry": "有色金属",
+      "amount_yi": 879.5814909395,
+      "share": 0.04630893349608809,
+      "share_change": 0.008261491166605121,
+      "history_percentile": 0.4509433962264151,
       "rank": 7
     },
     {
-      "industry": "有色金属",
-      "amount_yi": 884.003814236,
-      "share": 0.03804744232948297,
-      "share_change": -0.005634831215833802,
-      "history_percentile": 0.24160060400151,
+      "industry": "基础化工",
+      "amount_yi": 840.8631084934,
+      "share": 0.04427045608809102,
+      "share_change": 0.001582719765704385,
+      "history_percentile": 0.20830188679245282,
       "rank": 8
     },
     {
       "industry": "汽车",
-      "amount_yi": 785.1019929668,
-      "share": 0.033790717097733985,
-      "share_change": -0.0016472675633290232,
-      "history_percentile": 0.33144582861457156,
+      "amount_yi": 674.9387797708,
+      "share": 0.035534734857769625,
+      "share_change": 0.001744017760035639,
+      "history_percentile": 0.3920754716981132,
       "rank": 9
     },
     {
       "industry": "传媒",
-      "amount_yi": 775.7695837069,
-      "share": 0.0333890510671207,
-      "share_change": 0.0006344129733378695,
-      "history_percentile": 0.46055115137787844,
+      "amount_yi": 581.6932360003,
+      "share": 0.030625466382073984,
+      "share_change": -0.0027635846850467168,
+      "history_percentile": 0.3781132075471698,
       "rank": 10
     },
     {
       "industry": "国防军工",
-      "amount_yi": 559.6557137702,
-      "share": 0.02408753011143983,
-      "share_change": -4.556345866709582e-06,
-      "history_percentile": 0.46961117402793506,
+      "amount_yi": 448.574355136,
+      "share": 0.0236169134912736,
+      "share_change": -0.0004706166201662275,
+      "history_percentile": 0.45132075471698113,
       "rank": 11
     },
     {
       "industry": "银行",
-      "amount_yi": 547.6699779939,
-      "share": 0.02357166515318813,
-      "share_change": -0.0011708691373766948,
-      "history_percentile": 0.665911664779162,
+      "amount_yi": 389.5201577643,
+      "share": 0.020507779287199022,
+      "share_change": -0.003063885865989109,
+      "history_percentile": 0.5328301886792453,
       "rank": 12
     },
     {
-      "industry": "非银金融",
-      "amount_yi": 504.3565471893,
-      "share": 0.021707459101029496,
-      "share_change": -0.0036812420100622786,
-      "history_percentile": 0.08003020007550019,
+      "industry": "食品饮料",
+      "amount_yi": 342.5937621711,
+      "share": 0.018037159617365506,
+      "share_change": 0.0029058269913420764,
+      "history_percentile": 0.12188679245283018,
       "rank": 13
     },
     {
       "industry": "家用电器",
-      "amount_yi": 395.9549034922,
-      "share": 0.017041862391414517,
-      "share_change": -0.0017549280577016657,
-      "history_percentile": 0.5311438278595696,
+      "amount_yi": 315.6238123652,
+      "share": 0.016617223403587032,
+      "share_change": -0.0004246389878274845,
+      "history_percentile": 0.48754716981132074,
       "rank": 14
     },
     {
       "industry": "公用事业",
-      "amount_yi": 361.58000392160005,
-      "share": 0.015562369896097059,
-      "share_change": -0.0016877105355650856,
-      "history_percentile": 0.12684031710079274,
+      "amount_yi": 298.5100331684,
+      "share": 0.01571620300825693,
+      "share_change": 0.00015383311215987246,
+      "history_percentile": 0.13735849056603774,
       "rank": 15
     },
     {
-      "industry": "食品饮料",
-      "amount_yi": 351.5651759202,
-      "share": 0.01513133262602343,
-      "share_change": -0.001258512550565612,
-      "history_percentile": 0.08078520196300491,
+      "industry": "非银金融",
+      "amount_yi": 286.2349470758,
+      "share": 0.015069934127685331,
+      "share_change": -0.0066375249733441645,
+      "history_percentile": 0.014339622641509434,
       "rank": 16
     },
     {
       "industry": "农林牧渔",
-      "amount_yi": 274.9139637435,
-      "share": 0.011832271549801222,
-      "share_change": -0.0027228109897710923,
-      "history_percentile": 0.18799546998867497,
+      "amount_yi": 227.3704657352,
+      "share": 0.011970788250056739,
+      "share_change": 0.00013851670025551675,
+      "history_percentile": 0.19358490566037737,
       "rank": 17
     },
     {
-      "industry": "交通运输",
-      "amount_yi": 257.85277280599996,
-      "share": 0.011097959471263592,
-      "share_change": -0.0012115767599601684,
-      "history_percentile": 0.053227633069082674,
+      "industry": "建筑装饰",
+      "amount_yi": 218.1153771535,
+      "share": 0.011483518695109008,
+      "share_change": 0.0011579389207909234,
+      "history_percentile": 0.040377358490566034,
       "rank": 18
     },
     {
-      "industry": "建筑装饰",
-      "amount_yi": 239.9071092782,
-      "share": 0.010325579774318085,
-      "share_change": -0.0013189522141369755,
-      "history_percentile": 0.01812004530011325,
+      "industry": "交通运输",
+      "amount_yi": 217.5383112912,
+      "share": 0.011453136854523016,
+      "share_change": 0.0003551773832594241,
+      "history_percentile": 0.06113207547169811,
       "rank": 19
     },
     {
       "industry": "建筑材料",
-      "amount_yi": 236.1640028894,
-      "share": 0.010164476821856198,
-      "share_change": 0.0001849179034127818,
-      "history_percentile": 0.2559456398640997,
+      "amount_yi": 191.84407461840001,
+      "share": 0.01010036544042412,
+      "share_change": -6.411138143207727e-05,
+      "history_percentile": 0.25245283018867926,
       "rank": 20
     },
     {
-      "industry": "商贸零售",
-      "amount_yi": 210.13479645520002,
-      "share": 0.009044182186540246,
-      "share_change": -0.0018086098939123774,
-      "history_percentile": 0.15477538693846735,
+      "industry": "轻工制造",
+      "amount_yi": 175.012022347,
+      "share": 0.00921417763716968,
+      "share_change": 0.00023884920109307206,
+      "history_percentile": 0.07698113207547169,
       "rank": 21
     },
     {
-      "industry": "轻工制造",
-      "amount_yi": 208.5350311541,
-      "share": 0.008975328436076608,
-      "share_change": -0.0009120213285783024,
-      "history_percentile": 0.06493016232540581,
+      "industry": "房地产",
+      "amount_yi": 164.0287696131,
+      "share": 0.008635922267241839,
+      "share_change": 0.003400851587397365,
+      "history_percentile": 0.06830188679245283,
       "rank": 22
     },
     {
-      "industry": "环保",
-      "amount_yi": 157.2379475032,
-      "share": 0.006767506704487069,
-      "share_change": -0.0006461547194985323,
-      "history_percentile": 0.10079275198187995,
+      "industry": "商贸零售",
+      "amount_yi": 160.416502294,
+      "share": 0.008445740631118939,
+      "share_change": -0.0005984415554213078,
+      "history_percentile": 0.11962264150943397,
       "rank": 23
     },
     {
-      "industry": "石油石化",
-      "amount_yi": 145.8279689953,
-      "share": 0.006276422285767504,
-      "share_change": -0.000713429020948903,
-      "history_percentile": 0.11664779161947905,
+      "industry": "环保",
+      "amount_yi": 151.6096521,
+      "share": 0.007982070301371165,
+      "share_change": 0.001214563596884096,
+      "history_percentile": 0.2611320754716981,
       "rank": 24
     },
     {
-      "industry": "纺织服饰",
-      "amount_yi": 136.3575828938,
-      "share": 0.005868817744664739,
-      "share_change": -0.0013212476570061754,
-      "history_percentile": 0.13627784069460175,
+      "industry": "煤炭",
+      "amount_yi": 119.62172739040001,
+      "share": 0.0062979435964395925,
+      "share_change": 0.0007807439932245273,
+      "history_percentile": 0.23735849056603772,
       "rank": 25
     },
     {
-      "industry": "煤炭",
-      "amount_yi": 128.1879988386,
-      "share": 0.005517199603215065,
-      "share_change": -0.0004226660322017165,
-      "history_percentile": 0.16685541713854285,
+      "industry": "石油石化",
+      "amount_yi": 117.6443270787,
+      "share": 0.0061938357900874486,
+      "share_change": -8.25864956800551e-05,
+      "history_percentile": 0.1090566037735849,
       "rank": 26
     },
     {
-      "industry": "社会服务",
-      "amount_yi": 125.72402976459999,
-      "share": 0.005411150602368087,
-      "share_change": -8.7820126712497e-05,
-      "history_percentile": 0.3167232918082295,
+      "industry": "纺织服饰",
+      "amount_yi": 106.8664405159,
+      "share": 0.005626392708114482,
+      "share_change": -0.00024242503655025685,
+      "history_percentile": 0.1079245283018868,
       "rank": 27
     },
     {
-      "industry": "房地产",
-      "amount_yi": 121.6329446984,
-      "share": 0.005235070679844474,
-      "share_change": -0.00042062405751389954,
-      "history_percentile": 0.0011325028312570782,
+      "industry": "社会服务",
+      "amount_yi": 101.7579864828,
+      "share": 0.005357438596956495,
+      "share_change": -5.371200541159221e-05,
+      "history_percentile": 0.30754716981132074,
       "rank": 28
     },
     {
       "industry": "钢铁",
-      "amount_yi": 59.50211724,
-      "share": 0.002560965617696584,
-      "share_change": -0.0008459349607955998,
-      "history_percentile": 0.0011325028312570782,
+      "amount_yi": 69.267650253,
+      "share": 0.0036468605149594965,
+      "share_change": 0.0010858948972629124,
+      "history_percentile": 0.050188679245283016,
       "rank": 29
     },
     {
       "industry": "美容护理",
-      "amount_yi": 37.558674986199996,
-      "share": 0.0016165218944719842,
-      "share_change": -0.00023203536814986737,
-      "history_percentile": 0.09060022650056625,
+      "amount_yi": 34.543028071100004,
+      "share": 0.0018186498990439791,
+      "share_change": 0.0002021280045719949,
+      "history_percentile": 0.13849056603773585,
       "rank": 30
     },
     {
       "industry": "综合",
-      "amount_yi": 36.0614533851,
-      "share": 0.0015520816153635276,
-      "share_change": 0.00018704593440143345,
-      "history_percentile": 0.1264628161570404,
+      "amount_yi": 24.2223608496,
+      "share": 0.0012752788789407675,
+      "share_change": -0.00027680273642276005,
+      "history_percentile": 0.0660377358490566,
       "rank": 31
     }
   ],
   "top_industry_trend": [
-    {
-      "date": "2026-08-31",
-      "industry": "电子",
-      "share": 0.25183714157948367,
-      "latest_rank": 1
-    },
-    {
-      "date": "2026-08-31",
-      "industry": "电力设备",
-      "share": 0.07395868843081402,
-      "latest_rank": 5
-    },
-    {
-      "date": "2026-08-31",
-      "industry": "机械设备",
-      "share": 0.0774394432880175,
-      "latest_rank": 2
-    },
-    {
-      "date": "2026-08-31",
-      "industry": "计算机",
-      "share": 0.058640832873362025,
-      "latest_rank": 4
-    },
-    {
-      "date": "2026-08-31",
-      "industry": "通信",
-      "share": 0.0692283613382974,
-      "latest_rank": 3
-    },
     {
       "date": "2026-09-01",
       "industry": "电子",
@@ -5356,6 +5334,36 @@
       "industry": "通信",
       "share": 0.07879721052092688,
       "latest_rank": 3
+    },
+    {
+      "date": "2026-12-01",
+      "industry": "电子",
+      "share": 0.28166152312174964,
+      "latest_rank": 1
+    },
+    {
+      "date": "2026-12-01",
+      "industry": "电力设备",
+      "share": 0.0564371243682919,
+      "latest_rank": 5
+    },
+    {
+      "date": "2026-12-01",
+      "industry": "机械设备",
+      "share": 0.08440540699812073,
+      "latest_rank": 2
+    },
+    {
+      "date": "2026-12-01",
+      "industry": "计算机",
+      "share": 0.0741114473021042,
+      "latest_rank": 4
+    },
+    {
+      "date": "2026-12-01",
+      "industry": "通信",
+      "share": 0.07549890730140046,
+      "latest_rank": 3
     }
   ],
   "top_turnover_stocks": [
@@ -5363,1835 +5371,1835 @@
       "rank": 1,
       "stock_code": "300308.SZ",
       "stock_name": "中际旭创",
-      "amount_yi": 349.93989963129997,
-      "circulating_market_cap_yi": 5906.973736265701
+      "amount_yi": 218.6801173995,
+      "circulating_market_cap_yi": 5492.0792845443
     },
     {
       "rank": 2,
       "stock_code": "300502.SZ",
       "stock_name": "新易盛",
-      "amount_yi": 289.1994160023,
-      "circulating_market_cap_yi": 3016.355890192
+      "amount_yi": 212.0142858326,
+      "circulating_market_cap_yi": 2771.9357040816
     },
     {
       "rank": 3,
       "stock_code": "688825.SH",
       "stock_name": "长鑫科技",
-      "amount_yi": 225.49711853,
-      "circulating_market_cap_yi": 1793.1101182522
+      "amount_yi": 156.0211529,
+      "circulating_market_cap_yi": 1768.3434039117
     },
     {
       "rank": 4,
-      "stock_code": "688256.SH",
-      "stock_name": "寒武纪",
-      "amount_yi": 202.17229992,
-      "circulating_market_cap_yi": 7200.3155061992
+      "stock_code": "002384.SZ",
+      "stock_name": "东山精密",
+      "amount_yi": 148.8384685536,
+      "circulating_market_cap_yi": 1222.5971275137
     },
     {
       "rank": 5,
-      "stock_code": "300750.SZ",
-      "stock_name": "宁德时代",
-      "amount_yi": 160.9487285291,
-      "circulating_market_cap_yi": 9322.230177604
+      "stock_code": "603986.SH",
+      "stock_name": "兆易创新",
+      "amount_yi": 139.96309886,
+      "circulating_market_cap_yi": 1627.3638768001001
     },
     {
       "rank": 6,
-      "stock_code": "002384.SZ",
-      "stock_name": "东山精密",
-      "amount_yi": 153.7776901298,
-      "circulating_market_cap_yi": 1216.4973119325
+      "stock_code": "688256.SH",
+      "stock_name": "寒武纪",
+      "amount_yi": 129.40833531,
+      "circulating_market_cap_yi": 6711.129973376
     },
     {
       "rank": 7,
-      "stock_code": "300394.SZ",
-      "stock_name": "天孚通信",
-      "amount_yi": 150.9221247953,
-      "circulating_market_cap_yi": 1777.0111676023
+      "stock_code": "600410.SH",
+      "stock_name": "华胜天成",
+      "amount_yi": 118.45619059,
+      "circulating_market_cap_yi": 260.965734554
     },
     {
       "rank": 8,
-      "stock_code": "603986.SH",
-      "stock_name": "兆易创新",
-      "amount_yi": 143.74376689,
-      "circulating_market_cap_yi": 1603.4863043588998
+      "stock_code": "300750.SZ",
+      "stock_name": "宁德时代",
+      "amount_yi": 117.84543587690001,
+      "circulating_market_cap_yi": 9373.3575826
     },
     {
       "rank": 9,
-      "stock_code": "688981.SH",
-      "stock_name": "中芯国际",
-      "amount_yi": 121.11028696,
-      "circulating_market_cap_yi": 2714.4058157312
+      "stock_code": "600183.SH",
+      "stock_name": "生益科技",
+      "amount_yi": 88.20773511,
+      "circulating_market_cap_yi": 1789.0353021226001
     },
     {
       "rank": 10,
-      "stock_code": "688347.SH",
-      "stock_name": "华虹宏力",
-      "amount_yi": 117.71033244,
-      "circulating_market_cap_yi": 925.796375
+      "stock_code": "300408.SZ",
+      "stock_name": "三环集团",
+      "amount_yi": 83.0196784925,
+      "circulating_market_cap_yi": 1492.094807616
     },
     {
       "rank": 11,
-      "stock_code": "688012.SH",
-      "stock_name": "中微公司",
-      "amount_yi": 116.84537949,
-      "circulating_market_cap_yi": 2694.8719680875997
+      "stock_code": "300394.SZ",
+      "stock_name": "天孚通信",
+      "amount_yi": 82.21511441060001,
+      "circulating_market_cap_yi": 1665.3425537749
     },
     {
       "rank": 12,
-      "stock_code": "300476.SZ",
-      "stock_name": "胜宏科技",
-      "amount_yi": 112.38458878870001,
-      "circulating_market_cap_yi": 1261.9723622220001
+      "stock_code": "600584.SH",
+      "stock_name": "长电科技",
+      "amount_yi": 81.29606863,
+      "circulating_market_cap_yi": 1065.0595520640002
     },
     {
       "rank": 13,
-      "stock_code": "300604.SZ",
-      "stock_name": "长川科技",
-      "amount_yi": 103.1465176925,
-      "circulating_market_cap_yi": 1175.598595416
+      "stock_code": "600487.SH",
+      "stock_name": "亨通光电",
+      "amount_yi": 79.98053484,
+      "circulating_market_cap_yi": 1017.7724674035999
     },
     {
       "rank": 14,
-      "stock_code": "002371.SZ",
-      "stock_name": "北方华创",
-      "amount_yi": 99.7097255497,
-      "circulating_market_cap_yi": 4219.5044559384005
+      "stock_code": "688498.SH",
+      "stock_name": "源杰科技",
+      "amount_yi": 75.47110885,
+      "circulating_market_cap_yi": 998.0316798528
     },
     {
       "rank": 15,
-      "stock_code": "002463.SZ",
-      "stock_name": "沪电股份",
-      "amount_yi": 97.4670111826,
-      "circulating_market_cap_yi": 1853.352778116
+      "stock_code": "688347.SH",
+      "stock_name": "华虹宏力",
+      "amount_yi": 72.2772084,
+      "circulating_market_cap_yi": 860.3525
     },
     {
       "rank": 16,
-      "stock_code": "601138.SH",
-      "stock_name": "工业富联",
-      "amount_yi": 95.92928137,
-      "circulating_market_cap_yi": 9086.6098568436
+      "stock_code": "002371.SZ",
+      "stock_name": "北方华创",
+      "amount_yi": 69.4877918248,
+      "circulating_market_cap_yi": 4102.837470705601
     },
     {
       "rank": 17,
-      "stock_code": "600183.SH",
-      "stock_name": "生益科技",
-      "amount_yi": 95.80429626,
-      "circulating_market_cap_yi": 1804.9528445788
+      "stock_code": "688981.SH",
+      "stock_name": "中芯国际",
+      "amount_yi": 69.18053265,
+      "circulating_market_cap_yi": 2620.77802079
     },
     {
       "rank": 18,
-      "stock_code": "688041.SH",
-      "stock_name": "海光信息",
-      "amount_yi": 91.38523378,
-      "circulating_market_cap_yi": 4640.6644781019995
+      "stock_code": "300604.SZ",
+      "stock_name": "长川科技",
+      "amount_yi": 69.05793310770001,
+      "circulating_market_cap_yi": 1125.7775784825
     },
     {
       "rank": 19,
-      "stock_code": "688498.SH",
-      "stock_name": "源杰科技",
-      "amount_yi": 90.49290524,
-      "circulating_market_cap_yi": 1002.79989504
+      "stock_code": "000636.SZ",
+      "stock_name": "风华高科",
+      "amount_yi": 68.7676427585,
+      "circulating_market_cap_yi": 392.3268204011
     },
     {
       "rank": 20,
-      "stock_code": "688008.SH",
-      "stock_name": "澜起科技",
-      "amount_yi": 87.72224943,
-      "circulating_market_cap_yi": 1763.3952681484
+      "stock_code": "002463.SZ",
+      "stock_name": "沪电股份",
+      "amount_yi": 68.2216698956,
+      "circulating_market_cap_yi": 1743.9682450175999
     },
     {
       "rank": 21,
-      "stock_code": "600487.SH",
-      "stock_name": "亨通光电",
-      "amount_yi": 87.18418514,
-      "circulating_market_cap_yi": 1029.0592401858
+      "stock_code": "688012.SH",
+      "stock_name": "中微公司",
+      "amount_yi": 67.37235741,
+      "circulating_market_cap_yi": 2599.8042869534
     },
     {
       "rank": 22,
-      "stock_code": "600584.SH",
-      "stock_name": "长电科技",
-      "amount_yi": 74.56269632,
-      "circulating_market_cap_yi": 1034.997387288
+      "stock_code": "688820.SH",
+      "stock_name": "盛合晶微",
+      "amount_yi": 65.83915761,
+      "circulating_market_cap_yi": 279.489744784
     },
     {
       "rank": 23,
-      "stock_code": "000725.SZ",
-      "stock_name": "京东方A",
-      "amount_yi": 74.5304388217,
-      "circulating_market_cap_yi": 1674.3919046091999
+      "stock_code": "603893.SH",
+      "stock_name": "瑞芯微",
+      "amount_yi": 65.25842414,
+      "circulating_market_cap_yi": 978.316626375
     },
     {
       "rank": 24,
-      "stock_code": "600176.SH",
-      "stock_name": "中国巨石",
-      "amount_yi": 73.63983924,
-      "circulating_market_cap_yi": 1241.12094625
+      "stock_code": "002281.SZ",
+      "stock_name": "光迅科技",
+      "amount_yi": 61.41026707020001,
+      "circulating_market_cap_yi": 828.0037407568001
     },
     {
       "rank": 25,
-      "stock_code": "300274.SZ",
-      "stock_name": "阳光电源",
-      "amount_yi": 71.5619068697,
-      "circulating_market_cap_yi": 1234.5673783597001
+      "stock_code": "300476.SZ",
+      "stock_name": "胜宏科技",
+      "amount_yi": 60.4483848854,
+      "circulating_market_cap_yi": 1192.2377040600002
     },
     {
       "rank": 26,
-      "stock_code": "300059.SZ",
-      "stock_name": "东方财富",
-      "amount_yi": 70.84552438899999,
-      "circulating_market_cap_yi": 2561.4155153688002
+      "stock_code": "600206.SH",
+      "stock_name": "有研新材",
+      "amount_yi": 60.33723507,
+      "circulating_market_cap_yi": 382.9807273968
     },
     {
       "rank": 27,
-      "stock_code": "600519.SH",
-      "stock_name": "贵州茅台",
-      "amount_yi": 70.07969842,
-      "circulating_market_cap_yi": 18319.945862655
+      "stock_code": "688629.SH",
+      "stock_name": "华丰科技",
+      "amount_yi": 59.07368195,
+      "circulating_market_cap_yi": 604.361601441
     },
     {
       "rank": 28,
-      "stock_code": "688836.SH",
-      "stock_name": "宇树科技",
-      "amount_yi": 68.49161116,
-      "circulating_market_cap_yi": 243.98132148
+      "stock_code": "688008.SH",
+      "stock_name": "澜起科技",
+      "amount_yi": 57.33873356,
+      "circulating_market_cap_yi": 1738.2104486864002
     },
     {
       "rank": 29,
-      "stock_code": "300857.SZ",
-      "stock_name": "协创数据",
-      "amount_yi": 63.6122870134,
-      "circulating_market_cap_yi": 731.7500161788
+      "stock_code": "600519.SH",
+      "stock_name": "贵州茅台",
+      "amount_yi": 56.79880937,
+      "circulating_market_cap_yi": 18514.4585597706
     },
     {
       "rank": 30,
-      "stock_code": "601899.SH",
-      "stock_name": "紫金矿业",
-      "amount_yi": 63.16241102,
-      "circulating_market_cap_yi": 5129.84649186
+      "stock_code": "688041.SH",
+      "stock_name": "海光信息",
+      "amount_yi": 55.47685401,
+      "circulating_market_cap_yi": 4531.4450337
     },
     {
       "rank": 31,
-      "stock_code": "600036.SH",
-      "stock_name": "招商银行",
-      "amount_yi": 62.5118718,
-      "circulating_market_cap_yi": 8662.093765737101
+      "stock_code": "300274.SZ",
+      "stock_name": "阳光电源",
+      "amount_yi": 54.266578526800004,
+      "circulating_market_cap_yi": 1190.7534917161
     },
     {
       "rank": 32,
-      "stock_code": "688820.SH",
-      "stock_name": "盛合晶微",
-      "amount_yi": 62.2118771,
-      "circulating_market_cap_yi": 270.8929230736
+      "stock_code": "002436.SZ",
+      "stock_name": "兴森科技",
+      "amount_yi": 54.156424172399994,
+      "circulating_market_cap_yi": 463.4235881468
     },
     {
       "rank": 33,
-      "stock_code": "688808.SH",
-      "stock_name": "联讯仪器",
-      "amount_yi": 62.08171642,
-      "circulating_market_cap_yi": 253.6232452766
+      "stock_code": "600176.SH",
+      "stock_name": "中国巨石",
+      "amount_yi": 53.93107684,
+      "circulating_market_cap_yi": 1223.248804624
     },
     {
       "rank": 34,
-      "stock_code": "688072.SH",
-      "stock_name": "拓荆科技",
-      "amount_yi": 61.9857825,
-      "circulating_market_cap_yi": 1722.17502588
+      "stock_code": "601138.SH",
+      "stock_name": "工业富联",
+      "amount_yi": 53.77144857,
+      "circulating_market_cap_yi": 8707.5876942192
     },
     {
       "rank": 35,
-      "stock_code": "002475.SZ",
-      "stock_name": "立讯精密",
-      "amount_yi": 61.6335031928,
-      "circulating_market_cap_yi": 3741.3599387790005
+      "stock_code": "300285.SZ",
+      "stock_name": "国瓷材料",
+      "amount_yi": 53.0424159007,
+      "circulating_market_cap_yi": 351.3661477116
     },
     {
       "rank": 36,
-      "stock_code": "002156.SZ",
-      "stock_name": "通富微电",
-      "amount_yi": 60.78939529270001,
-      "circulating_market_cap_yi": 669.8034107908001
+      "stock_code": "300339.SZ",
+      "stock_name": "润和软件",
+      "amount_yi": 51.6327373904,
+      "circulating_market_cap_yi": 308.8193754657
     },
     {
       "rank": 37,
-      "stock_code": "601318.SH",
-      "stock_name": "中国平安",
-      "amount_yi": 60.5999246,
-      "circulating_market_cap_yi": 5948.316316314001
+      "stock_code": "600186.SH",
+      "stock_name": "莲花控股",
+      "amount_yi": 50.82047398,
+      "circulating_market_cap_yi": 200.9202300793
     },
     {
       "rank": 38,
-      "stock_code": "603893.SH",
-      "stock_name": "瑞芯微",
-      "amount_yi": 59.49475632,
-      "circulating_market_cap_yi": 985.936903875
+      "stock_code": "000823.SZ",
+      "stock_name": "超声电子",
+      "amount_yi": 50.740329494499996,
+      "circulating_market_cap_yi": 144.2115572808
     },
     {
       "rank": 39,
-      "stock_code": "300408.SZ",
-      "stock_name": "三环集团",
-      "amount_yi": 59.1584935876,
-      "circulating_market_cap_yi": 1447.2197758080001
+      "stock_code": "000988.SZ",
+      "stock_name": "华工科技",
+      "amount_yi": 49.0229849268,
+      "circulating_market_cap_yi": 722.7856845144
     },
     {
       "rank": 40,
-      "stock_code": "002428.SZ",
-      "stock_name": "云南锗业",
-      "amount_yi": 58.923786356499996,
-      "circulating_market_cap_yi": 490.6698355
+      "stock_code": "001309.SZ",
+      "stock_name": "德明利",
+      "amount_yi": 48.94618856899999,
+      "circulating_market_cap_yi": 446.5216287444
     },
     {
       "rank": 41,
-      "stock_code": "600522.SH",
-      "stock_name": "中天科技",
-      "amount_yi": 58.66308426,
-      "circulating_market_cap_yi": 839.9269093572
+      "stock_code": "600839.SH",
+      "stock_name": "四川长虹",
+      "amount_yi": 47.78971549,
+      "circulating_market_cap_yi": 319.3551372652
     },
     {
       "rank": 42,
-      "stock_code": "603259.SH",
-      "stock_name": "药明康德",
-      "amount_yi": 58.21591709,
-      "circulating_market_cap_yi": 3796.48517761
+      "stock_code": "000725.SZ",
+      "stock_name": "京东方A",
+      "amount_yi": 47.603770137299996,
+      "circulating_market_cap_yi": 1600.5216735235
     },
     {
       "rank": 43,
-      "stock_code": "688525.SH",
-      "stock_name": "佰维存储",
-      "amount_yi": 57.73548385,
-      "circulating_market_cap_yi": 701.6703850753
+      "stock_code": "002156.SZ",
+      "stock_name": "通富微电",
+      "amount_yi": 47.2581088159,
+      "circulating_market_cap_yi": 665.2510541248
     },
     {
       "rank": 44,
-      "stock_code": "601398.SH",
-      "stock_name": "工商银行",
-      "amount_yi": 57.17017783,
-      "circulating_market_cap_yi": 24265.09912851
+      "stock_code": "688525.SH",
+      "stock_name": "佰维存储",
+      "amount_yi": 46.2268057,
+      "circulating_market_cap_yi": 688.210565447
     },
     {
       "rank": 45,
-      "stock_code": "300223.SZ",
-      "stock_name": "君正股份",
-      "amount_yi": 57.0355104745,
-      "circulating_market_cap_yi": 436.5697611536
+      "stock_code": "601899.SH",
+      "stock_name": "紫金矿业",
+      "amount_yi": 46.10231853,
+      "circulating_market_cap_yi": 5098.94380215
     },
     {
       "rank": 46,
-      "stock_code": "301308.SZ",
-      "stock_name": "江波龙",
-      "amount_yi": 55.465057200100006,
-      "circulating_market_cap_yi": 634.166757
+      "stock_code": "603259.SH",
+      "stock_name": "药明康德",
+      "amount_yi": 45.85563375,
+      "circulating_market_cap_yi": 3734.4058434354006
     },
     {
       "rank": 47,
-      "stock_code": "603083.SH",
-      "stock_name": "剑桥科技",
-      "amount_yi": 55.21321791,
-      "circulating_market_cap_yi": 316.9541877873
+      "stock_code": "000657.SZ",
+      "stock_name": "中钨高新",
+      "amount_yi": 45.7385890048,
+      "circulating_market_cap_yi": 590.9422941102
     },
     {
       "rank": 48,
-      "stock_code": "000988.SZ",
-      "stock_name": "华工科技",
-      "amount_yi": 55.032506678800004,
-      "circulating_market_cap_yi": 713.2383207728999
+      "stock_code": "688836.SH",
+      "stock_name": "宇树科技",
+      "amount_yi": 45.35621618,
+      "circulating_market_cap_yi": 224.36412804
     },
     {
       "rank": 49,
-      "stock_code": "600900.SH",
-      "stock_name": "长江电力",
-      "amount_yi": 54.39668807,
-      "circulating_market_cap_yi": 7592.4879572748
+      "stock_code": "301316.SZ",
+      "stock_name": "慧博云通",
+      "amount_yi": 43.682703155,
+      "circulating_market_cap_yi": 200.74902913870002
     },
     {
       "rank": 50,
-      "stock_code": "000938.SZ",
-      "stock_name": "紫光股份",
-      "amount_yi": 53.3784155666,
-      "circulating_market_cap_yi": 733.0366263461999
+      "stock_code": "301308.SZ",
+      "stock_name": "江波龙",
+      "amount_yi": 43.5021498855,
+      "circulating_market_cap_yi": 616.4100878039999
     },
     {
       "rank": 51,
-      "stock_code": "300339.SZ",
-      "stock_name": "润和软件",
-      "amount_yi": 52.827914707299996,
-      "circulating_market_cap_yi": 323.7509594721
+      "stock_code": "002428.SZ",
+      "stock_name": "云南锗业",
+      "amount_yi": 43.2215680853,
+      "circulating_market_cap_yi": 479.4381065
     },
     {
       "rank": 52,
-      "stock_code": "600206.SH",
-      "stock_name": "有研新材",
-      "amount_yi": 52.50339415,
-      "circulating_market_cap_yi": 371.5522574148
+      "stock_code": "002008.SZ",
+      "stock_name": "大族激光",
+      "amount_yi": 42.8617825456,
+      "circulating_market_cap_yi": 520.0824859740001
     },
     {
       "rank": 53,
-      "stock_code": "002916.SZ",
-      "stock_name": "深南电路",
-      "amount_yi": 52.1621758356,
-      "circulating_market_cap_yi": 1644.8810274854998
+      "stock_code": "002579.SZ",
+      "stock_name": "中京电子",
+      "amount_yi": 42.829787482,
+      "circulating_market_cap_yi": 120.771719199
     },
     {
       "rank": 54,
-      "stock_code": "688629.SH",
-      "stock_name": "华丰科技",
-      "amount_yi": 50.31401767,
-      "circulating_market_cap_yi": 614.0424508919999
+      "stock_code": "601869.SH",
+      "stock_name": "长飞光纤",
+      "amount_yi": 42.40827387,
+      "circulating_market_cap_yi": 1044.6958052940001
     },
     {
       "rank": 55,
-      "stock_code": "300058.SZ",
-      "stock_name": "蓝色光标",
-      "amount_yi": 50.0925016403,
-      "circulating_market_cap_yi": 451.4353506036
+      "stock_code": "002916.SZ",
+      "stock_name": "深南电路",
+      "amount_yi": 42.376350133,
+      "circulating_market_cap_yi": 1649.1360044775
     },
     {
       "rank": 56,
-      "stock_code": "002242.SZ",
-      "stock_name": "九阳股份",
-      "amount_yi": 50.0570379747,
-      "circulating_market_cap_yi": 353.2307203125
+      "stock_code": "300475.SZ",
+      "stock_name": "香农芯创",
+      "amount_yi": 42.085076805199996,
+      "circulating_market_cap_yi": 430.5940324203
     },
     {
       "rank": 57,
-      "stock_code": "300570.SZ",
-      "stock_name": "太辰光",
-      "amount_yi": 48.102653467799996,
-      "circulating_market_cap_yi": 229.94435363099998
+      "stock_code": "300857.SZ",
+      "stock_name": "协创数据",
+      "amount_yi": 41.6952817146,
+      "circulating_market_cap_yi": 698.3409802536
     },
     {
       "rank": 58,
-      "stock_code": "002185.SZ",
-      "stock_name": "华天科技",
-      "amount_yi": 48.087452141899995,
-      "circulating_market_cap_yi": 496.513132836
+      "stock_code": "300223.SZ",
+      "stock_name": "君正股份",
+      "amount_yi": 40.4285654382,
+      "circulating_market_cap_yi": 424.2678534848
     },
     {
       "rank": 59,
-      "stock_code": "001309.SZ",
-      "stock_name": "德明利",
-      "amount_yi": 47.910672964700005,
-      "circulating_market_cap_yi": 443.38398456990006
+      "stock_code": "600522.SH",
+      "stock_name": "中天科技",
+      "amount_yi": 39.59878837,
+      "circulating_market_cap_yi": 815.0123768975999
     },
     {
       "rank": 60,
-      "stock_code": "300666.SZ",
-      "stock_name": "江丰电子",
-      "amount_yi": 47.549265383199995,
-      "circulating_market_cap_yi": 523.3599035028
+      "stock_code": "600036.SH",
+      "stock_name": "招商银行",
+      "amount_yi": 39.5214277,
+      "circulating_market_cap_yi": 8734.295071238601
     },
     {
       "rank": 61,
-      "stock_code": "002050.SZ",
-      "stock_name": "三花智控",
-      "amount_yi": 47.2996249946,
-      "circulating_market_cap_yi": 1339.1111230976
+      "stock_code": "601398.SH",
+      "stock_name": "工商银行",
+      "amount_yi": 39.31749442,
+      "circulating_market_cap_yi": 24453.8276772873
     },
     {
       "rank": 62,
-      "stock_code": "300136.SZ",
-      "stock_name": "信维通信",
-      "amount_yi": 46.4322373671,
-      "circulating_market_cap_yi": 383.630795295
+      "stock_code": "002475.SZ",
+      "stock_name": "立讯精密",
+      "amount_yi": 39.0986093325,
+      "circulating_market_cap_yi": 3668.7620097435006
     },
     {
       "rank": 63,
-      "stock_code": "688017.SH",
-      "stock_name": "绿的谐波",
-      "amount_yi": 46.14310081,
-      "circulating_market_cap_yi": 568.3233875
+      "stock_code": "300059.SZ",
+      "stock_name": "东方财富",
+      "amount_yi": 38.1901093674,
+      "circulating_market_cap_yi": 2500.6224256053
     },
     {
       "rank": 64,
-      "stock_code": "000977.SZ",
-      "stock_name": "浪潮信息",
-      "amount_yi": 45.5730483496,
-      "circulating_market_cap_yi": 729.9372344064
+      "stock_code": "600111.SH",
+      "stock_name": "北方稀土",
+      "amount_yi": 37.94822719,
+      "circulating_market_cap_yi": 1295.2780911886
     },
     {
       "rank": 65,
-      "stock_code": "688120.SH",
-      "stock_name": "华海清科",
-      "amount_yi": 45.12401204,
-      "circulating_market_cap_yi": 1204.4430248
+      "stock_code": "600549.SH",
+      "stock_name": "厦门钨业",
+      "amount_yi": 37.24657927,
+      "circulating_market_cap_yi": 583.812244886
     },
     {
       "rank": 66,
-      "stock_code": "300413.SZ",
-      "stock_name": "芒果超媒",
-      "amount_yi": 44.4327302546,
-      "circulating_market_cap_yi": 335.62843620300004
+      "stock_code": "002708.SZ",
+      "stock_name": "光洋股份",
+      "amount_yi": 37.047915483000004,
+      "circulating_market_cap_yi": 161.96582687880002
     },
     {
       "rank": 67,
-      "stock_code": "601288.SH",
-      "stock_name": "农业银行",
-      "amount_yi": 43.78784613,
-      "circulating_market_cap_yi": 24549.8798087513
+      "stock_code": "688072.SH",
+      "stock_name": "拓荆科技",
+      "amount_yi": 36.98017194,
+      "circulating_market_cap_yi": 1669.3161884519998
     },
     {
       "rank": 68,
-      "stock_code": "688630.SH",
-      "stock_name": "芯碁微装",
-      "amount_yi": 43.23666794,
-      "circulating_market_cap_yi": 394.56344442
+      "stock_code": "300613.SZ",
+      "stock_name": "富瀚微",
+      "amount_yi": 36.0265422807,
+      "circulating_market_cap_yi": 195.5516850138
     },
     {
       "rank": 69,
-      "stock_code": "000823.SZ",
-      "stock_name": "超声电子",
-      "amount_yi": 42.8281029742,
-      "circulating_market_cap_yi": 131.1230496068
+      "stock_code": "603083.SH",
+      "stock_name": "剑桥科技",
+      "amount_yi": 35.66352131,
+      "circulating_market_cap_yi": 308.65897776
     },
     {
       "rank": 70,
-      "stock_code": "300757.SZ",
-      "stock_name": "罗博特科",
-      "amount_yi": 42.2729101697,
-      "circulating_market_cap_yi": 443.80735581
+      "stock_code": "300136.SZ",
+      "stock_name": "信维通信",
+      "amount_yi": 35.4817770207,
+      "circulating_market_cap_yi": 371.25560835
     },
     {
       "rank": 71,
-      "stock_code": "688361.SH",
-      "stock_name": "中科飞测",
-      "amount_yi": 42.01426948,
-      "circulating_market_cap_yi": 1017.1124826861002
+      "stock_code": "688808.SH",
+      "stock_name": "联讯仪器",
+      "amount_yi": 35.21547266,
+      "circulating_market_cap_yi": 236.3712243387
     },
     {
       "rank": 72,
-      "stock_code": "688702.SH",
-      "stock_name": "盛科通信",
-      "amount_yi": 41.71617403,
-      "circulating_market_cap_yi": 478.42679487419997
+      "stock_code": "603799.SH",
+      "stock_name": "华友钴业",
+      "amount_yi": 35.11783048,
+      "circulating_market_cap_yi": 641.4089255406
     },
     {
       "rank": 73,
-      "stock_code": "300324.SZ",
-      "stock_name": "旋极信息",
-      "amount_yi": 41.697549385500004,
-      "circulating_market_cap_yi": 114.56888431600001
+      "stock_code": "603236.SH",
+      "stock_name": "移远通信",
+      "amount_yi": 34.30674406,
+      "circulating_market_cap_yi": 384.01170633
     },
     {
       "rank": 74,
-      "stock_code": "300548.SZ",
-      "stock_name": "长芯博创",
-      "amount_yi": 41.6693298147,
-      "circulating_market_cap_yi": 396.60952433399996
+      "stock_code": "300058.SZ",
+      "stock_name": "蓝色光标",
+      "amount_yi": 34.2078291958,
+      "circulating_market_cap_yi": 423.61190834760004
     },
     {
       "rank": 75,
-      "stock_code": "002579.SZ",
-      "stock_name": "中京电子",
-      "amount_yi": 41.276654995,
-      "circulating_market_cap_yi": 124.855786998
+      "stock_code": "600900.SH",
+      "stock_name": "长江电力",
+      "amount_yi": 33.44945934,
+      "circulating_market_cap_yi": 7648.7648580216
     },
     {
       "rank": 76,
-      "stock_code": "000636.SZ",
-      "stock_name": "风华高科",
-      "amount_yi": 40.8706093794,
-      "circulating_market_cap_yi": 370.7540089839
+      "stock_code": "300666.SZ",
+      "stock_name": "江丰电子",
+      "amount_yi": 33.4176102838,
+      "circulating_market_cap_yi": 497.0081101048
     },
     {
       "rank": 77,
-      "stock_code": "603228.SH",
-      "stock_name": "景旺电子",
-      "amount_yi": 40.06927874,
-      "circulating_market_cap_yi": 675.2956572252
+      "stock_code": "300607.SZ",
+      "stock_name": "拓斯达",
+      "amount_yi": 33.2836530059,
+      "circulating_market_cap_yi": 115.841614306
     },
     {
       "rank": 78,
-      "stock_code": "300475.SZ",
-      "stock_name": "香农芯创",
-      "amount_yi": 39.9671253311,
-      "circulating_market_cap_yi": 426.86458395
+      "stock_code": "300570.SZ",
+      "stock_name": "太辰光",
+      "amount_yi": 33.0487613599,
+      "circulating_market_cap_yi": 224.12659935
     },
     {
       "rank": 79,
-      "stock_code": "301236.SZ",
-      "stock_name": "软通动力",
-      "amount_yi": 39.5992114453,
-      "circulating_market_cap_yi": 351.3440781136
+      "stock_code": "603629.SH",
+      "stock_name": "利通电子",
+      "amount_yi": 32.94766442,
+      "circulating_market_cap_yi": 249.33178586
     },
     {
       "rank": 80,
-      "stock_code": "002436.SZ",
-      "stock_name": "兴森科技",
-      "amount_yi": 39.562046296300004,
-      "circulating_market_cap_yi": 440.958245518
+      "stock_code": "300413.SZ",
+      "stock_name": "芒果超媒",
+      "amount_yi": 32.7821872347,
+      "circulating_market_cap_yi": 308.553387316
     },
     {
       "rank": 81,
-      "stock_code": "605488.SH",
-      "stock_name": "福莱新材",
-      "amount_yi": 39.30347033,
-      "circulating_market_cap_yi": 170.0432863353
+      "stock_code": "000938.SZ",
+      "stock_name": "紫光股份",
+      "amount_yi": 32.7213599891,
+      "circulating_market_cap_yi": 720.7383138480001
     },
     {
       "rank": 82,
-      "stock_code": "301396.SZ",
-      "stock_name": "宏景科技",
-      "amount_yi": 39.0185116934,
-      "circulating_market_cap_yi": 181.5673686645
+      "stock_code": "000977.SZ",
+      "stock_name": "浪潮信息",
+      "amount_yi": 32.6389246402,
+      "circulating_market_cap_yi": 713.3610874032
     },
     {
       "rank": 83,
-      "stock_code": "688521.SH",
-      "stock_name": "芯原股份",
-      "amount_yi": 38.88901768,
-      "circulating_market_cap_yi": 528.2293002012
+      "stock_code": "688630.SH",
+      "stock_name": "芯碁微装",
+      "amount_yi": 32.63022205,
+      "circulating_market_cap_yi": 394.9454924964
     },
     {
       "rank": 84,
-      "stock_code": "300620.SZ",
-      "stock_name": "光库科技",
-      "amount_yi": 38.266535531500004,
-      "circulating_market_cap_yi": 529.2743962758
+      "stock_code": "301313.SZ",
+      "stock_name": "凡拓数创",
+      "amount_yi": 32.2812882738,
+      "circulating_market_cap_yi": 69.549494654
     },
     {
       "rank": 85,
-      "stock_code": "300033.SZ",
-      "stock_name": "同花顺",
-      "amount_yi": 38.2605133508,
-      "circulating_market_cap_yi": 916.27677251
+      "stock_code": "002815.SZ",
+      "stock_name": "崇达技术",
+      "amount_yi": 32.2385607709,
+      "circulating_market_cap_yi": 142.993399176
     },
     {
       "rank": 86,
-      "stock_code": "600030.SH",
-      "stock_name": "中信证券",
-      "amount_yi": 37.88688237,
-      "circulating_market_cap_yi": 3199.9975959672
+      "stock_code": "601318.SH",
+      "stock_name": "中国平安",
+      "amount_yi": 32.19525486,
+      "circulating_market_cap_yi": 5990.956576646
     },
     {
       "rank": 87,
-      "stock_code": "000530.SZ",
-      "stock_name": "冰山冷热",
-      "amount_yi": 37.8842046316,
-      "circulating_market_cap_yi": 95.898652655
+      "stock_code": "605488.SH",
+      "stock_name": "福莱新材",
+      "amount_yi": 32.11132906,
+      "circulating_market_cap_yi": 165.7451937897
     },
     {
       "rank": 88,
-      "stock_code": "688146.SH",
-      "stock_name": "中船特气",
-      "amount_yi": 37.31458004,
-      "circulating_market_cap_yi": 802.058823975
+      "stock_code": "002185.SZ",
+      "stock_name": "华天科技",
+      "amount_yi": 31.983291882899998,
+      "circulating_market_cap_yi": 484.52488818
     },
     {
       "rank": 89,
-      "stock_code": "002815.SZ",
-      "stock_name": "崇达技术",
-      "amount_yi": 37.019890556,
-      "circulating_market_cap_yi": 136.6985810601
+      "stock_code": "688120.SH",
+      "stock_name": "华海清科",
+      "amount_yi": 31.24774587,
+      "circulating_market_cap_yi": 1114.296052016
     },
     {
       "rank": 90,
-      "stock_code": "688585.SH",
-      "stock_name": "上纬新材",
-      "amount_yi": 36.98620013,
-      "circulating_market_cap_yi": 862.3873744640001
+      "stock_code": "300324.SZ",
+      "stock_name": "旋极信息",
+      "amount_yi": 31.2327124325,
+      "circulating_market_cap_yi": 101.0600158668
     },
     {
       "rank": 91,
-      "stock_code": "002008.SZ",
-      "stock_name": "大族激光",
-      "amount_yi": 36.81619463,
-      "circulating_market_cap_yi": 501.139084167
+      "stock_code": "600105.SH",
+      "stock_name": "永鼎股份",
+      "amount_yi": 31.09877553,
+      "circulating_market_cap_yi": 335.08920861840005
     },
     {
       "rank": 92,
-      "stock_code": "603019.SH",
-      "stock_name": "中科曙光",
-      "amount_yi": 36.70992073,
-      "circulating_market_cap_yi": 1165.8681125819
+      "stock_code": "688017.SH",
+      "stock_name": "绿的谐波",
+      "amount_yi": 30.81641172,
+      "circulating_market_cap_yi": 532.8306753
     },
     {
       "rank": 93,
-      "stock_code": "000333.SZ",
-      "stock_name": "美的集团",
-      "amount_yi": 36.3387712533,
-      "circulating_market_cap_yi": 6376.0890617172
+      "stock_code": "002081.SZ",
+      "stock_name": "金螳螂",
+      "amount_yi": 30.3407869854,
+      "circulating_market_cap_yi": 143.5029859452
     },
     {
       "rank": 94,
-      "stock_code": "688313.SH",
-      "stock_name": "仕佳光子",
-      "amount_yi": 36.21699243,
-      "circulating_market_cap_yi": 447.3760674544
+      "stock_code": "002636.SZ",
+      "stock_name": "金安国纪",
+      "amount_yi": 30.250049050500003,
+      "circulating_market_cap_yi": 407.5104247497
     },
     {
       "rank": 95,
-      "stock_code": "600641.SH",
-      "stock_name": "先导基电",
-      "amount_yi": 36.19362692,
-      "circulating_market_cap_yi": 284.214377568
+      "stock_code": "601288.SH",
+      "stock_name": "农业银行",
+      "amount_yi": 30.02316234,
+      "circulating_market_cap_yi": 24549.8798087513
     },
     {
       "rank": 96,
-      "stock_code": "300115.SZ",
-      "stock_name": "长盈精密",
-      "amount_yi": 36.1393703348,
-      "circulating_market_cap_yi": 396.6314703138
+      "stock_code": "300548.SZ",
+      "stock_name": "长芯博创",
+      "amount_yi": 29.872338042,
+      "circulating_market_cap_yi": 392.782667794
     },
     {
       "rank": 97,
-      "stock_code": "301313.SZ",
-      "stock_name": "凡拓数创",
-      "amount_yi": 35.7839715436,
-      "circulating_market_cap_yi": 75.64963706649999
+      "stock_code": "688702.SH",
+      "stock_name": "盛科通信",
+      "amount_yi": 29.77321496,
+      "circulating_market_cap_yi": 468.3720350396
     },
     {
       "rank": 98,
-      "stock_code": "688200.SH",
-      "stock_name": "华峰测控",
-      "amount_yi": 35.36741346,
-      "circulating_market_cap_yi": 510.033769512
+      "stock_code": "000034.SZ",
+      "stock_name": "神州数码",
+      "amount_yi": 29.6838378936,
+      "circulating_market_cap_yi": 202.0122713739
     },
     {
       "rank": 99,
-      "stock_code": "688766.SH",
-      "stock_name": "普冉股份",
-      "amount_yi": 35.14000076,
-      "circulating_market_cap_yi": 331.311516084
+      "stock_code": "002222.SZ",
+      "stock_name": "福晶科技",
+      "amount_yi": 29.324199751,
+      "circulating_market_cap_yi": 261.696808126
     },
     {
       "rank": 100,
-      "stock_code": "600186.SH",
-      "stock_name": "莲花控股",
-      "amount_yi": 34.84657018,
-      "circulating_market_cap_yi": 189.1119173587
+      "stock_code": "300115.SZ",
+      "stock_name": "长盈精密",
+      "amount_yi": 29.236209353400003,
+      "circulating_market_cap_yi": 378.713826891
     },
     {
       "rank": 101,
-      "stock_code": "688372.SH",
-      "stock_name": "伟测科技",
-      "amount_yi": 34.68099945,
-      "circulating_market_cap_yi": 188.47216065400002
+      "stock_code": "688361.SH",
+      "stock_name": "中科飞测",
+      "amount_yi": 29.15803921,
+      "circulating_market_cap_yi": 982.22416209
     },
     {
       "rank": 102,
-      "stock_code": "002241.SZ",
-      "stock_name": "歌尔股份",
-      "amount_yi": 34.667371435599996,
-      "circulating_market_cap_yi": 757.8129217536
+      "stock_code": "300017.SZ",
+      "stock_name": "网宿科技",
+      "amount_yi": 28.952619055,
+      "circulating_market_cap_yi": 386.9177800905
     },
     {
       "rank": 103,
-      "stock_code": "600150.SH",
-      "stock_name": "中国船舶",
-      "amount_yi": 34.64811885,
-      "circulating_market_cap_yi": 2697.1826696192
+      "stock_code": "002164.SZ",
+      "stock_name": "宁波东力",
+      "amount_yi": 28.5833869008,
+      "circulating_market_cap_yi": 125.0294022658
     },
     {
       "rank": 104,
-      "stock_code": "300085.SZ",
-      "stock_name": "银之杰",
-      "amount_yi": 34.6238877144,
-      "circulating_market_cap_yi": 187.4257111035
+      "stock_code": "688507.SH",
+      "stock_name": "索辰科技",
+      "amount_yi": 28.30592618,
+      "circulating_market_cap_yi": 179.8126152336
     },
     {
       "rank": 105,
-      "stock_code": "688783.SH",
-      "stock_name": "西安奕材",
-      "amount_yi": 34.35210097,
-      "circulating_market_cap_yi": 547.2349907614
+      "stock_code": "002086.SZ",
+      "stock_name": "东方海洋",
+      "amount_yi": 27.882647894,
+      "circulating_market_cap_yi": 67.191278975
     },
     {
       "rank": 106,
-      "stock_code": "300285.SZ",
-      "stock_name": "国瓷材料",
-      "amount_yi": 34.1417520475,
-      "circulating_market_cap_yi": 349.91492698490003
+      "stock_code": "002050.SZ",
+      "stock_name": "三花智控",
+      "amount_yi": 27.8014473946,
+      "circulating_market_cap_yi": 1299.247837184
     },
     {
       "rank": 107,
-      "stock_code": "688019.SH",
-      "stock_name": "安集科技",
-      "amount_yi": 34.12800387,
-      "circulating_market_cap_yi": 561.7799314343
+      "stock_code": "000333.SZ",
+      "stock_name": "美的集团",
+      "amount_yi": 27.7900391661,
+      "circulating_market_cap_yi": 6370.57937145
     },
     {
       "rank": 108,
-      "stock_code": "600839.SH",
-      "stock_name": "四川长虹",
-      "amount_yi": 34.03126437,
-      "circulating_market_cap_yi": 336.43048419990004
+      "stock_code": "002242.SZ",
+      "stock_name": "九阳股份",
+      "amount_yi": 27.6719102017,
+      "circulating_market_cap_yi": 317.8847953125
     },
     {
       "rank": 109,
-      "stock_code": "300433.SZ",
-      "stock_name": "蓝思科技",
-      "amount_yi": 33.999488651,
-      "circulating_market_cap_yi": 1289.458613898
+      "stock_code": "300757.SZ",
+      "stock_name": "罗博特科",
+      "amount_yi": 27.3363236806,
+      "circulating_market_cap_yi": 439.7594425647
     },
     {
       "rank": 110,
-      "stock_code": "688002.SH",
-      "stock_name": "睿创微纳",
-      "amount_yi": 33.88781555,
-      "circulating_market_cap_yi": 626.0712648007999
+      "stock_code": "688766.SH",
+      "stock_name": "普冉股份",
+      "amount_yi": 26.77993515,
+      "circulating_market_cap_yi": 321.050970927
     },
     {
       "rank": 111,
-      "stock_code": "688141.SH",
-      "stock_name": "杰华特",
-      "amount_yi": 33.87235649,
-      "circulating_market_cap_yi": 360.3467908432
+      "stock_code": "688535.SH",
+      "stock_name": "华海诚科",
+      "amount_yi": 26.73854887,
+      "circulating_market_cap_yi": 140.134232448
     },
     {
       "rank": 112,
-      "stock_code": "300613.SZ",
-      "stock_name": "富瀚微",
-      "amount_yi": 33.6578130124,
-      "circulating_market_cap_yi": 188.343216517
+      "stock_code": "688141.SH",
+      "stock_name": "杰华特",
+      "amount_yi": 26.34391676,
+      "circulating_market_cap_yi": 341.151342
     },
     {
       "rank": 113,
-      "stock_code": "601166.SH",
-      "stock_name": "兴业银行",
-      "amount_yi": 33.47824219,
-      "circulating_market_cap_yi": 4143.688901406999
+      "stock_code": "600498.SH",
+      "stock_name": "烽火通信",
+      "amount_yi": 26.33170494,
+      "circulating_market_cap_yi": 375.0011673743999
     },
     {
       "rank": 114,
-      "stock_code": "301660.SZ",
-      "stock_name": "粤芯半导体",
-      "amount_yi": 33.3566150308,
-      "circulating_market_cap_yi": 82.88677726
+      "stock_code": "002409.SZ",
+      "stock_name": "雅克科技",
+      "amount_yi": 26.313376357,
+      "circulating_market_cap_yi": 285.714904059
     },
     {
       "rank": 115,
-      "stock_code": "600601.SH",
-      "stock_name": "方正科技",
-      "amount_yi": 33.31155962,
-      "circulating_market_cap_yi": 387.83727569100006
+      "stock_code": "688585.SH",
+      "stock_name": "上纬新材",
+      "amount_yi": 25.95840704,
+      "circulating_market_cap_yi": 794.62260416
     },
     {
       "rank": 116,
-      "stock_code": "002636.SZ",
-      "stock_name": "金安国纪",
-      "amount_yi": 33.0408341064,
-      "circulating_market_cap_yi": 407.2203301245
+      "stock_code": "603186.SH",
+      "stock_name": "华正新材",
+      "amount_yi": 25.74284011,
+      "circulating_market_cap_yi": 237.63170908080002
     },
     {
       "rank": 117,
-      "stock_code": "688018.SH",
-      "stock_name": "乐鑫科技",
-      "amount_yi": 32.93040441,
-      "circulating_market_cap_yi": 412.51638736
+      "stock_code": "301396.SZ",
+      "stock_name": "宏景科技",
+      "amount_yi": 25.5965519878,
+      "circulating_market_cap_yi": 172.66659125899997
     },
     {
       "rank": 118,
-      "stock_code": "601689.SH",
-      "stock_name": "拓普集团",
-      "amount_yi": 32.36763883,
-      "circulating_market_cap_yi": 955.462001884
+      "stock_code": "002642.SZ",
+      "stock_name": "荣联科技",
+      "amount_yi": 25.4798014104,
+      "circulating_market_cap_yi": 68.8705105833
     },
     {
       "rank": 119,
-      "stock_code": "000100.SZ",
-      "stock_name": "TCL科技",
-      "amount_yi": 32.0860519353,
-      "circulating_market_cap_yi": 989.6570276112
+      "stock_code": "601988.SH",
+      "stock_name": "中国银行",
+      "amount_yi": 25.38971685,
+      "circulating_market_cap_yi": 15090.810862973602
     },
     {
       "rank": 120,
-      "stock_code": "688048.SH",
-      "stock_name": "长光华芯",
-      "amount_yi": 32.07275161,
-      "circulating_market_cap_yi": 265.7596420668
+      "stock_code": "301236.SZ",
+      "stock_name": "软通动力",
+      "amount_yi": 25.321132615,
+      "circulating_market_cap_yi": 328.51712837450003
     },
     {
       "rank": 121,
-      "stock_code": "601088.SH",
-      "stock_name": "中国神华",
-      "amount_yi": 31.83077221,
-      "circulating_market_cap_yi": 8533.672392503
+      "stock_code": "300454.SZ",
+      "stock_name": "深信服",
+      "amount_yi": 25.198578372600004,
+      "circulating_market_cap_yi": 362.42100957919996
     },
     {
       "rank": 122,
-      "stock_code": "000678.SZ",
-      "stock_name": "襄阳轴承",
-      "amount_yi": 31.790115963,
-      "circulating_market_cap_yi": 97.89731276100001
+      "stock_code": "688195.SH",
+      "stock_name": "腾景科技",
+      "amount_yi": 25.12442253,
+      "circulating_market_cap_yi": 228.282054
     },
     {
       "rank": 123,
-      "stock_code": "301526.SZ",
-      "stock_name": "国际复材",
-      "amount_yi": 31.620800217,
-      "circulating_market_cap_yi": 280.8785846
+      "stock_code": "603228.SH",
+      "stock_name": "景旺电子",
+      "amount_yi": 25.1033604,
+      "circulating_market_cap_yi": 661.1533397963999
     },
     {
       "rank": 124,
-      "stock_code": "603993.SH",
-      "stock_name": "洛阳钼业",
-      "amount_yi": 31.45185712,
-      "circulating_market_cap_yi": 2226.25737744
+      "stock_code": "688519.SH",
+      "stock_name": "南亚新材",
+      "amount_yi": 24.86044585,
+      "circulating_market_cap_yi": 442.3264188
     },
     {
       "rank": 125,
-      "stock_code": "301511.SZ",
-      "stock_name": "德福科技",
-      "amount_yi": 31.270309958400002,
-      "circulating_market_cap_yi": 235.7600764998
+      "stock_code": "688048.SH",
+      "stock_name": "长光华芯",
+      "amount_yi": 24.77696862,
+      "circulating_market_cap_yi": 255.27098545830003
     },
     {
       "rank": 126,
-      "stock_code": "300364.SZ",
-      "stock_name": "中文在线",
-      "amount_yi": 30.9698396547,
-      "circulating_market_cap_yi": 169.3040382943
+      "stock_code": "002565.SZ",
+      "stock_name": "顺灏股份",
+      "amount_yi": 24.7479430543,
+      "circulating_market_cap_yi": 103.34562927
     },
     {
       "rank": 127,
-      "stock_code": "688037.SH",
-      "stock_name": "芯源微",
-      "amount_yi": 30.8289191,
-      "circulating_market_cap_yi": 635.7266596416
+      "stock_code": "300567.SZ",
+      "stock_name": "精测电子",
+      "amount_yi": 24.5678975746,
+      "circulating_market_cap_yi": 272.3919065946
     },
     {
       "rank": 128,
-      "stock_code": "000063.SZ",
-      "stock_name": "中兴通讯",
-      "amount_yi": 30.6379967977,
-      "circulating_market_cap_yi": 1134.9836631776
+      "stock_code": "002747.SZ",
+      "stock_name": "埃斯顿",
+      "amount_yi": 24.5085641806,
+      "circulating_market_cap_yi": 233.50577397810002
     },
     {
       "rank": 129,
-      "stock_code": "002685.SZ",
-      "stock_name": "华东重机",
-      "amount_yi": 30.5882979187,
-      "circulating_market_cap_yi": 83.2268775016
+      "stock_code": "688313.SH",
+      "stock_name": "仕佳光子",
+      "amount_yi": 24.33339986,
+      "circulating_market_cap_yi": 437.70356003520004
     },
     {
       "rank": 130,
-      "stock_code": "300346.SZ",
-      "stock_name": "南大光电",
-      "amount_yi": 30.510382920500003,
-      "circulating_market_cap_yi": 308.688702159
+      "stock_code": "688521.SH",
+      "stock_name": "芯原股份",
+      "amount_yi": 24.27658062,
+      "circulating_market_cap_yi": 517.2902625227999
     },
     {
       "rank": 131,
-      "stock_code": "002594.SZ",
-      "stock_name": "比亚迪",
-      "amount_yi": 30.159847952800003,
-      "circulating_market_cap_yi": 2649.4748149756
+      "stock_code": "000100.SZ",
+      "stock_name": "TCL科技",
+      "amount_yi": 23.9715131639,
+      "circulating_market_cap_yi": 967.5305493515999
     },
     {
       "rank": 132,
-      "stock_code": "600105.SH",
-      "stock_name": "永鼎股份",
-      "amount_yi": 29.82807195,
-      "circulating_market_cap_yi": 337.42840030159994
+      "stock_code": "300006.SZ",
+      "stock_name": "莱美药业",
+      "amount_yi": 23.905097186,
+      "circulating_market_cap_yi": 93.3345673832
     },
     {
       "rank": 133,
-      "stock_code": "300903.SZ",
-      "stock_name": "科翔股份",
-      "amount_yi": 29.795542014099997,
-      "circulating_market_cap_yi": 249.83099798399996
+      "stock_code": "000831.SZ",
+      "stock_name": "中国稀土",
+      "amount_yi": 23.9044300294,
+      "circulating_market_cap_yi": 461.5249289643
     },
     {
       "rank": 134,
-      "stock_code": "000657.SZ",
-      "stock_name": "中钨高新",
-      "amount_yi": 29.7352703267,
-      "circulating_market_cap_yi": 567.3976183487999
+      "stock_code": "300047.SZ",
+      "stock_name": "天源迪科",
+      "amount_yi": 23.860947921300003,
+      "circulating_market_cap_yi": 64.09557041759999
     },
     {
       "rank": 135,
-      "stock_code": "002281.SZ",
-      "stock_name": "光迅科技",
-      "amount_yi": 29.658514351199997,
-      "circulating_market_cap_yi": 752.7020905152001
+      "stock_code": "000678.SZ",
+      "stock_name": "襄阳轴承",
+      "amount_yi": 23.634839728200003,
+      "circulating_market_cap_yi": 88.84296036009998
     },
     {
       "rank": 136,
-      "stock_code": "600103.SH",
-      "stock_name": "青山纸业",
-      "amount_yi": 29.20488491,
-      "circulating_market_cap_yi": 92.69658706930001
+      "stock_code": "688146.SH",
+      "stock_name": "中船特气",
+      "amount_yi": 23.56064366,
+      "circulating_market_cap_yi": 784.3235298475
     },
     {
       "rank": 137,
-      "stock_code": "603799.SH",
-      "stock_name": "华友钴业",
-      "amount_yi": 29.15387064,
-      "circulating_market_cap_yi": 625.5530250858001
+      "stock_code": "300369.SZ",
+      "stock_name": "绿盟科技",
+      "amount_yi": 23.4186320689,
+      "circulating_market_cap_yi": 99.93296793599998
     },
     {
       "rank": 138,
-      "stock_code": "002080.SZ",
-      "stock_name": "中材科技",
-      "amount_yi": 29.083243134299998,
-      "circulating_market_cap_yi": 600.2648059968001
+      "stock_code": "300620.SZ",
+      "stock_name": "光库科技",
+      "amount_yi": 23.297364205999997,
+      "circulating_market_cap_yi": 498.87679671399997
     },
     {
       "rank": 139,
-      "stock_code": "601328.SH",
-      "stock_name": "交通银行",
-      "amount_yi": 28.94652981,
-      "circulating_market_cap_yi": 2286.5529502012996
+      "stock_code": "301526.SZ",
+      "stock_name": "国际复材",
+      "amount_yi": 23.206285498099998,
+      "circulating_market_cap_yi": 278.9124345078
     },
     {
       "rank": 140,
-      "stock_code": "300209.SZ",
-      "stock_name": "行云科技",
-      "amount_yi": 28.894556744000003,
-      "circulating_market_cap_yi": 189.8132242055
+      "stock_code": "000062.SZ",
+      "stock_name": "深圳华强",
+      "amount_yi": 22.864778216799998,
+      "circulating_market_cap_yi": 225.2506608968
     },
     {
       "rank": 141,
-      "stock_code": "300489.SZ",
-      "stock_name": "光智科技",
-      "amount_yi": 28.8833997377,
-      "circulating_market_cap_yi": 253.3314104211
+      "stock_code": "002491.SZ",
+      "stock_name": "通鼎互联",
+      "amount_yi": 22.8007900547,
+      "circulating_market_cap_yi": 164.5879845604
     },
     {
       "rank": 142,
-      "stock_code": "002086.SZ",
-      "stock_name": "东方海洋",
-      "amount_yi": 28.6674637742,
-      "circulating_market_cap_yi": 71.776095658
+      "stock_code": "002080.SZ",
+      "stock_name": "中材科技",
+      "amount_yi": 22.7516977564,
+      "circulating_market_cap_yi": 600.9360554304
     },
     {
       "rank": 143,
       "stock_code": "600887.SH",
       "stock_name": "伊利股份",
-      "amount_yi": 28.43134424,
-      "circulating_market_cap_yi": 2041.7508014924
+      "amount_yi": 22.72102523,
+      "circulating_market_cap_yi": 2067.5559133485
     },
     {
       "rank": 144,
-      "stock_code": "300124.SZ",
-      "stock_name": "汇川技术",
-      "amount_yi": 28.2701601106,
-      "circulating_market_cap_yi": 1362.0705913559998
+      "stock_code": "600276.SH",
+      "stock_name": "恒瑞医药",
+      "amount_yi": 22.67710229,
+      "circulating_market_cap_yi": 3073.4032956132
     },
     {
       "rank": 145,
-      "stock_code": "688183.SH",
-      "stock_name": "生益电子",
-      "amount_yi": 27.95223181,
-      "circulating_market_cap_yi": 823.4359421454001
+      "stock_code": "300903.SZ",
+      "stock_name": "科翔股份",
+      "amount_yi": 22.6764064329,
+      "circulating_market_cap_yi": 244.06837018239997
     },
     {
       "rank": 146,
-      "stock_code": "688167.SH",
-      "stock_name": "炬光科技",
-      "amount_yi": 27.7126019,
-      "circulating_market_cap_yi": 193.8909440602
+      "stock_code": "601689.SH",
+      "stock_name": "拓普集团",
+      "amount_yi": 22.6704424,
+      "circulating_market_cap_yi": 918.619887588
     },
     {
       "rank": 147,
-      "stock_code": "600498.SH",
-      "stock_name": "烽火通信",
-      "amount_yi": 27.69940261,
-      "circulating_market_cap_yi": 381.4864368
+      "stock_code": "600715.SH",
+      "stock_name": "文投控股",
+      "amount_yi": 22.64964724,
+      "circulating_market_cap_yi": 78.7152366275
     },
     {
       "rank": 148,
-      "stock_code": "688507.SH",
-      "stock_name": "索辰科技",
-      "amount_yi": 27.47301538,
-      "circulating_market_cap_yi": 183.4928080128
+      "stock_code": "688627.SH",
+      "stock_name": "精智达",
+      "amount_yi": 22.58650819,
+      "circulating_market_cap_yi": 237.2563895262
     },
     {
       "rank": 149,
-      "stock_code": "300014.SZ",
-      "stock_name": "亿纬锂能",
-      "amount_yi": 27.4421532327,
-      "circulating_market_cap_yi": 975.5386190703999
+      "stock_code": "603667.SH",
+      "stock_name": "五洲新春",
+      "amount_yi": 22.49345419,
+      "circulating_market_cap_yi": 206.4039403814
     },
     {
       "rank": 150,
-      "stock_code": "000021.SZ",
-      "stock_name": "深科技",
-      "amount_yi": 27.235305616599998,
-      "circulating_market_cap_yi": 440.37639205979997
+      "stock_code": "300346.SZ",
+      "stock_name": "南大光电",
+      "amount_yi": 22.401924591300002,
+      "circulating_market_cap_yi": 309.68169605400004
     },
     {
       "rank": 151,
-      "stock_code": "000338.SZ",
-      "stock_name": "潍柴动力",
-      "amount_yi": 27.202466076700002,
-      "circulating_market_cap_yi": 1008.6258825005
+      "stock_code": "603019.SH",
+      "stock_name": "中科曙光",
+      "amount_yi": 22.3082532,
+      "circulating_market_cap_yi": 1153.1463609458
     },
     {
       "rank": 152,
-      "stock_code": "002415.SZ",
-      "stock_name": "海康威视",
-      "amount_yi": 27.0777060096,
-      "circulating_market_cap_yi": 3098.287095675
+      "stock_code": "300033.SZ",
+      "stock_name": "同花顺",
+      "amount_yi": 21.940062924699998,
+      "circulating_market_cap_yi": 885.3688718104999
     },
     {
       "rank": 153,
-      "stock_code": "603629.SH",
-      "stock_name": "利通电子",
-      "amount_yi": 26.9370254,
-      "circulating_market_cap_yi": 248.24600366
+      "stock_code": "002594.SZ",
+      "stock_name": "比亚迪",
+      "amount_yi": 21.869070054699996,
+      "circulating_market_cap_yi": 2678.7661922404
     },
     {
       "rank": 154,
-      "stock_code": "601869.SH",
-      "stock_name": "长飞光纤",
-      "amount_yi": 26.89139401,
-      "circulating_market_cap_yi": 989.7588652412
+      "stock_code": "600150.SH",
+      "stock_name": "中国船舶",
+      "amount_yi": 21.77772194,
+      "circulating_market_cap_yi": 2673.8532436264
     },
     {
       "rank": 155,
       "stock_code": "600722.SH",
       "stock_name": "金牛化工",
-      "amount_yi": 26.8226289,
-      "circulating_market_cap_yi": 107.89870061359998
+      "amount_yi": 21.71295399,
+      "circulating_market_cap_yi": 97.14964973279999
     },
     {
       "rank": 156,
-      "stock_code": "688519.SH",
-      "stock_name": "南亚新材",
-      "amount_yi": 26.81527254,
-      "circulating_market_cap_yi": 423.92752201800005
+      "stock_code": "603993.SH",
+      "stock_name": "洛阳钼业",
+      "amount_yi": 21.67414223,
+      "circulating_market_cap_yi": 2189.5896088704
     },
     {
       "rank": 157,
-      "stock_code": "600276.SH",
-      "stock_name": "恒瑞医药",
-      "amount_yi": 26.76105781,
-      "circulating_market_cap_yi": 3125.71111426
+      "stock_code": "301511.SZ",
+      "stock_name": "德福科技",
+      "amount_yi": 21.5842945247,
+      "circulating_market_cap_yi": 234.2053516125
     },
     {
       "rank": 158,
-      "stock_code": "601939.SH",
-      "stock_name": "建设银行",
-      "amount_yi": 26.72945093,
-      "circulating_market_cap_yi": 1182.8979828198
+      "stock_code": "300085.SZ",
+      "stock_name": "银之杰",
+      "amount_yi": 21.5569999603,
+      "circulating_market_cap_yi": 173.82078842549998
     },
     {
       "rank": 159,
-      "stock_code": "002851.SZ",
-      "stock_name": "麦格米特",
-      "amount_yi": 26.7211193411,
-      "circulating_market_cap_yi": 357.853058388
+      "stock_code": "301660.SZ",
+      "stock_name": "粤芯半导体",
+      "amount_yi": 21.5073450446,
+      "circulating_market_cap_yi": 80.69271550900001
     },
     {
       "rank": 160,
-      "stock_code": "600825.SH",
-      "stock_name": "新华传媒",
-      "amount_yi": 26.56493415,
-      "circulating_market_cap_yi": 142.1047476
+      "stock_code": "601208.SH",
+      "stock_name": "东材科技",
+      "amount_yi": 21.40041065,
+      "circulating_market_cap_yi": 325.6829808232
     },
     {
       "rank": 161,
-      "stock_code": "600118.SH",
-      "stock_name": "中国卫星",
-      "amount_yi": 26.51372436,
-      "circulating_market_cap_yi": 620.4520491344999
+      "stock_code": "300364.SZ",
+      "stock_name": "中文在线",
+      "amount_yi": 21.3017463532,
+      "circulating_market_cap_yi": 157.66893062550002
     },
     {
       "rank": 162,
-      "stock_code": "300567.SZ",
-      "stock_name": "精测电子",
-      "amount_yi": 26.0477716395,
-      "circulating_market_cap_yi": 273.6633866954
+      "stock_code": "600127.SH",
+      "stock_name": "金健米业",
+      "amount_yi": 21.06824982,
+      "circulating_market_cap_yi": 61.803723893400004
     },
     {
       "rank": 163,
-      "stock_code": "300418.SZ",
-      "stock_name": "昆仑万维",
-      "amount_yi": 25.8071852199,
-      "circulating_market_cap_yi": 439.0122871386
+      "stock_code": "688372.SH",
+      "stock_name": "伟测科技",
+      "amount_yi": 20.79418932,
+      "circulating_market_cap_yi": 180.119666946
     },
     {
       "rank": 164,
-      "stock_code": "688322.SH",
-      "stock_name": "奥比中光",
-      "amount_yi": 25.65131674,
-      "circulating_market_cap_yi": 362.297518752
+      "stock_code": "600010.SH",
+      "stock_name": "包钢股份",
+      "amount_yi": 20.68855294,
+      "circulating_market_cap_yi": 638.8915224948
     },
     {
       "rank": 165,
-      "stock_code": "688795.SH",
-      "stock_name": "摩尔线程",
-      "amount_yi": 25.60960637,
-      "circulating_market_cap_yi": 178.024
+      "stock_code": "688037.SH",
+      "stock_name": "芯源微",
+      "amount_yi": 20.65866112,
+      "circulating_market_cap_yi": 599.9549090196
     },
     {
       "rank": 166,
-      "stock_code": "002938.SZ",
-      "stock_name": "鹏鼎控股",
-      "amount_yi": 25.215976019899998,
-      "circulating_market_cap_yi": 1214.555659275
+      "stock_code": "688018.SH",
+      "stock_name": "乐鑫科技",
+      "amount_yi": 20.38016056,
+      "circulating_market_cap_yi": 385.562191595
     },
     {
       "rank": 167,
-      "stock_code": "601988.SH",
-      "stock_name": "中国银行",
-      "amount_yi": 24.99114646,
-      "circulating_market_cap_yi": 15364.8060322734
+      "stock_code": "600601.SH",
+      "stock_name": "方正科技",
+      "amount_yi": 20.31679357,
+      "circulating_market_cap_yi": 373.24124918649994
     },
     {
       "rank": 168,
-      "stock_code": "688126.SH",
-      "stock_name": "沪硅产业",
-      "amount_yi": 24.80323777,
-      "circulating_market_cap_yi": 670.9686826852001
+      "stock_code": "605376.SH",
+      "stock_name": "博迁新材",
+      "amount_yi": 20.04302982,
+      "circulating_market_cap_yi": 194.68272
     },
     {
       "rank": 169,
-      "stock_code": "002122.SZ",
-      "stock_name": "汇洲智能",
-      "amount_yi": 24.767217151500002,
-      "circulating_market_cap_yi": 86.42673690299999
+      "stock_code": "603078.SH",
+      "stock_name": "江化微",
+      "amount_yi": 19.98426426,
+      "circulating_market_cap_yi": 123.982375232
     },
     {
       "rank": 170,
-      "stock_code": "603236.SH",
-      "stock_name": "移远通信",
-      "amount_yi": 24.76470444,
-      "circulating_market_cap_yi": 382.8738938668
+      "stock_code": "000889.SZ",
+      "stock_name": "中嘉博创",
+      "amount_yi": 19.9465569326,
+      "circulating_market_cap_yi": 42.5331931539
     },
     {
       "rank": 171,
-      "stock_code": "002409.SZ",
-      "stock_name": "雅克科技",
-      "amount_yi": 24.7531210327,
-      "circulating_market_cap_yi": 280.77780148050005
+      "stock_code": "601939.SH",
+      "stock_name": "建设银行",
+      "amount_yi": 19.92077283,
+      "circulating_market_cap_yi": 1174.2636909744
     },
     {
       "rank": 172,
-      "stock_code": "600941.SH",
-      "stock_name": "中国移动",
-      "amount_yi": 24.61501344,
-      "circulating_market_cap_yi": 926.2398315419999
+      "stock_code": "002484.SZ",
+      "stock_name": "江海股份",
+      "amount_yi": 19.8966676884,
+      "circulating_market_cap_yi": 288.55930427550004
     },
     {
       "rank": 173,
-      "stock_code": "301413.SZ",
-      "stock_name": "安培龙",
-      "amount_yi": 24.5281299272,
-      "circulating_market_cap_yi": 81.33159054379999
+      "stock_code": "002261.SZ",
+      "stock_name": "拓维信息",
+      "amount_yi": 19.882469529,
+      "circulating_market_cap_yi": 319.8780397471
     },
     {
       "rank": 174,
-      "stock_code": "002714.SZ",
-      "stock_name": "牧原股份",
-      "amount_yi": 24.511581875,
-      "circulating_market_cap_yi": 1385.0459094322
+      "stock_code": "603626.SH",
+      "stock_name": "科森科技",
+      "amount_yi": 19.78770681,
+      "circulating_market_cap_yi": 163.13462886
     },
     {
       "rank": 175,
-      "stock_code": "300054.SZ",
-      "stock_name": "鼎龙股份",
-      "amount_yi": 24.3291057757,
-      "circulating_market_cap_yi": 497.39318476799997
+      "stock_code": "688200.SH",
+      "stock_name": "华峰测控",
+      "amount_yi": 19.73073569,
+      "circulating_market_cap_yi": 492.73767165
     },
     {
       "rank": 176,
-      "stock_code": "301217.SZ",
-      "stock_name": "铜冠铜箔",
-      "amount_yi": 23.8856615248,
-      "circulating_market_cap_yi": 605.6787564464
+      "stock_code": "601166.SH",
+      "stock_name": "兴业银行",
+      "amount_yi": 19.62843237,
+      "circulating_market_cap_yi": 4179.6657713375
     },
     {
       "rank": 177,
-      "stock_code": "688082.SH",
-      "stock_name": "盛美上海",
-      "amount_yi": 23.48996549,
-      "circulating_market_cap_yi": 1340.0772003329998
+      "stock_code": "688331.SH",
+      "stock_name": "荣昌生物",
+      "amount_yi": 19.57824735,
+      "circulating_market_cap_yi": 341.82551424
     },
     {
       "rank": 178,
-      "stock_code": "603466.SH",
-      "stock_name": "风语筑",
-      "amount_yi": 23.41585812,
-      "circulating_market_cap_yi": 104.33352648559999
+      "stock_code": "688783.SH",
+      "stock_name": "西安奕材",
+      "amount_yi": 19.43691636,
+      "circulating_market_cap_yi": 524.2523634536
     },
     {
       "rank": 179,
-      "stock_code": "600919.SH",
-      "stock_name": "江苏银行",
-      "amount_yi": 23.31963332,
-      "circulating_market_cap_yi": 2486.6044647365
+      "stock_code": "600030.SH",
+      "stock_name": "中信证券",
+      "amount_yi": 19.3206903,
+      "circulating_market_cap_yi": 3156.1620124608003
     },
     {
       "rank": 180,
-      "stock_code": "300672.SZ",
-      "stock_name": "国科微",
-      "amount_yi": 23.2005104509,
-      "circulating_market_cap_yi": 292.2852137256
+      "stock_code": "002241.SZ",
+      "stock_name": "歌尔股份",
+      "amount_yi": 19.303585306,
+      "circulating_market_cap_yi": 750.8547062783999
     },
     {
       "rank": 181,
-      "stock_code": "002747.SZ",
-      "stock_name": "埃斯顿",
-      "amount_yi": 23.0761317091,
-      "circulating_market_cap_yi": 238.1335336908
+      "stock_code": "002536.SZ",
+      "stock_name": "飞龙股份",
+      "amount_yi": 19.2914832089,
+      "circulating_market_cap_yi": 154.16271852629998
     },
     {
       "rank": 182,
-      "stock_code": "601601.SH",
-      "stock_name": "中国太保",
-      "amount_yi": 23.05968832,
-      "circulating_market_cap_yi": 2313.6240117899997
+      "stock_code": "601088.SH",
+      "stock_name": "中国神华",
+      "amount_yi": 19.14460314,
+      "circulating_market_cap_yi": 8469.2673178426
     },
     {
       "rank": 183,
-      "stock_code": "002148.SZ",
-      "stock_name": "北纬科技",
-      "amount_yi": 22.8330939342,
-      "circulating_market_cap_yi": 49.7031325322
+      "stock_code": "000700.SZ",
+      "stock_name": "模塑科技",
+      "amount_yi": 19.1178977325,
+      "circulating_market_cap_yi": 154.31838689089997
     },
     {
       "rank": 184,
-      "stock_code": "000651.SZ",
-      "stock_name": "格力电器",
-      "amount_yi": 22.6951577422,
-      "circulating_market_cap_yi": 2205.1571964
+      "stock_code": "000530.SZ",
+      "stock_name": "冰山冷热",
+      "amount_yi": 19.1136742124,
+      "circulating_market_cap_yi": 86.296785055
     },
     {
       "rank": 185,
-      "stock_code": "601857.SH",
-      "stock_name": "中国石油",
-      "amount_yi": 22.5523529,
-      "circulating_market_cap_yi": 20126.9142727774
+      "stock_code": "002837.SZ",
+      "stock_name": "英维克",
+      "amount_yi": 19.059985708299997,
+      "circulating_market_cap_yi": 426.3451495904
     },
     {
       "rank": 186,
-      "stock_code": "600988.SH",
-      "stock_name": "赤峰黄金",
-      "amount_yi": 22.51311642,
-      "circulating_market_cap_yi": 631.1215856754
+      "stock_code": "688183.SH",
+      "stock_name": "生益电子",
+      "amount_yi": 19.00549816,
+      "circulating_market_cap_yi": 768.2386798248
     },
     {
       "rank": 187,
-      "stock_code": "688172.SH",
-      "stock_name": "燕东微",
-      "amount_yi": 22.33241625,
-      "circulating_market_cap_yi": 536.6822154947
+      "stock_code": "688002.SH",
+      "stock_name": "睿创微纳",
+      "amount_yi": 18.97071193,
+      "circulating_market_cap_yi": 590.0842713675
     },
     {
       "rank": 188,
-      "stock_code": "301165.SZ",
-      "stock_name": "锐捷网络",
-      "amount_yi": 22.323859581,
-      "circulating_market_cap_yi": 913.18181766
+      "stock_code": "688019.SH",
+      "stock_name": "安集科技",
+      "amount_yi": 18.83376566,
+      "circulating_market_cap_yi": 542.3696252793
     },
     {
       "rank": 189,
-      "stock_code": "002837.SZ",
-      "stock_name": "英维克",
-      "amount_yi": 22.3167189077,
-      "circulating_market_cap_yi": 420.21232112
+      "stock_code": "002851.SZ",
+      "stock_name": "麦格米特",
+      "amount_yi": 18.7327485081,
+      "circulating_market_cap_yi": 353.522603336
     },
     {
       "rank": 190,
-      "stock_code": "300007.SZ",
-      "stock_name": "汉威科技",
-      "amount_yi": 22.19298143,
-      "circulating_market_cap_yi": 125.8058456382
+      "stock_code": "300759.SZ",
+      "stock_name": "康龙化成",
+      "amount_yi": 18.6369003203,
+      "circulating_market_cap_yi": 616.7198776222
     },
     {
       "rank": 191,
-      "stock_code": "688409.SH",
-      "stock_name": "富创精密",
-      "amount_yi": 22.01098656,
-      "circulating_market_cap_yi": 407.26032543
+      "stock_code": "688322.SH",
+      "stock_name": "奥比中光",
+      "amount_yi": 18.57626596,
+      "circulating_market_cap_yi": 352.207004304
     },
     {
       "rank": 192,
-      "stock_code": "600309.SH",
-      "stock_name": "万华化学",
-      "amount_yi": 21.86516931,
-      "circulating_market_cap_yi": 2165.9733180294
+      "stock_code": "603256.SH",
+      "stock_name": "宏和科技",
+      "amount_yi": 18.54715322,
+      "circulating_market_cap_yi": 725.116494312
     },
     {
       "rank": 193,
-      "stock_code": "688802.SH",
-      "stock_name": "沐曦股份",
-      "amount_yi": 21.84872732,
-      "circulating_market_cap_yi": 132.01898368679997
+      "stock_code": "300489.SZ",
+      "stock_name": "光智科技",
+      "amount_yi": 18.5291391416,
+      "circulating_market_cap_yi": 242.25048696870002
     },
     {
       "rank": 194,
-      "stock_code": "002028.SZ",
-      "stock_name": "思源电气",
-      "amount_yi": 21.7296156194,
-      "circulating_market_cap_yi": 700.9060347669999
+      "stock_code": "301413.SZ",
+      "stock_name": "安培龙",
+      "amount_yi": 18.4035151258,
+      "circulating_market_cap_yi": 72.823430917
     },
     {
       "rank": 195,
-      "stock_code": "601211.SH",
-      "stock_name": "国泰海通",
-      "amount_yi": 21.65956749,
-      "circulating_market_cap_yi": 2217.7605515575997
+      "stock_code": "600825.SH",
+      "stock_name": "新华传媒",
+      "amount_yi": 18.35945645,
+      "circulating_market_cap_yi": 127.89427284
     },
     {
       "rank": 196,
-      "stock_code": "301550.SZ",
-      "stock_name": "斯菱智驱",
-      "amount_yi": 21.594787056399998,
-      "circulating_market_cap_yi": 268.29628497
+      "stock_code": "300433.SZ",
+      "stock_name": "蓝思科技",
+      "amount_yi": 18.3255849819,
+      "circulating_market_cap_yi": 1243.901704344
     },
     {
       "rank": 197,
-      "stock_code": "600127.SH",
-      "stock_name": "金健米业",
-      "amount_yi": 21.46342307,
-      "circulating_market_cap_yi": 62.252972146
+      "stock_code": "688795.SH",
+      "stock_name": "摩尔线程",
+      "amount_yi": 18.14901625,
+      "circulating_market_cap_yi": 168.9912
     },
     {
       "rank": 198,
-      "stock_code": "300760.SZ",
-      "stock_name": "迈瑞医疗",
-      "amount_yi": 21.4454327552,
-      "circulating_market_cap_yi": 2161.031928825
+      "stock_code": "601328.SH",
+      "stock_name": "交通银行",
+      "amount_yi": 18.09164787,
+      "circulating_market_cap_yi": 2320.447121641
     },
     {
       "rank": 199,
-      "stock_code": "002396.SZ",
-      "stock_name": "星网锐捷",
-      "amount_yi": 21.4275795315,
-      "circulating_market_cap_yi": 182.3855575248
+      "stock_code": "301536.SZ",
+      "stock_name": "星宸科技",
+      "amount_yi": 18.0581688322,
+      "circulating_market_cap_yi": 177.84287786150003
     },
     {
       "rank": 200,
-      "stock_code": "600667.SH",
-      "stock_name": "太极实业",
-      "amount_yi": 21.35882127,
-      "circulating_market_cap_yi": 272.73710001119997
+      "stock_code": "002685.SZ",
+      "stock_name": "华东重机",
+      "amount_yi": 17.9907221172,
+      "circulating_market_cap_yi": 74.8638861788
     },
     {
       "rank": 201,
-      "stock_code": "301269.SZ",
-      "stock_name": "华大九天",
-      "amount_yi": 21.3424695747,
-      "circulating_market_cap_yi": 602.8245771769
+      "stock_code": "300568.SZ",
+      "stock_name": "星源材质",
+      "amount_yi": 17.7817526249,
+      "circulating_market_cap_yi": 150.82930173359998
     },
     {
       "rank": 202,
-      "stock_code": "688195.SH",
-      "stock_name": "腾景科技",
-      "amount_yi": 21.34080227,
-      "circulating_market_cap_yi": 222.396629
+      "stock_code": "300748.SZ",
+      "stock_name": "金力永磁",
+      "amount_yi": 17.7491661369,
+      "circulating_market_cap_yi": 296.554128856
     },
     {
       "rank": 203,
-      "stock_code": "300759.SZ",
-      "stock_name": "康龙化成",
-      "amount_yi": 21.2690680901,
-      "circulating_market_cap_yi": 648.5285933918
+      "stock_code": "601872.SH",
+      "stock_name": "招商轮船",
+      "amount_yi": 17.70810619,
+      "circulating_market_cap_yi": 1308.8826911742
     },
     {
       "rank": 204,
-      "stock_code": "688025.SH",
-      "stock_name": "杰普特",
-      "amount_yi": 21.23117978,
-      "circulating_market_cap_yi": 287.90470226699995
+      "stock_code": "603466.SH",
+      "stock_name": "风语筑",
+      "amount_yi": 17.69718288,
+      "circulating_market_cap_yi": 96.77916054280001
     },
     {
       "rank": 205,
-      "stock_code": "688110.SH",
-      "stock_name": "东芯股份",
-      "amount_yi": 21.18627881,
-      "circulating_market_cap_yi": 338.10197068260004
+      "stock_code": "000021.SZ",
+      "stock_name": "深科技",
+      "amount_yi": 17.6824051611,
+      "circulating_market_cap_yi": 430.234582383
     },
     {
       "rank": 206,
-      "stock_code": "301536.SZ",
-      "stock_name": "星宸科技",
-      "amount_yi": 21.098573733800002,
-      "circulating_market_cap_yi": 180.643701115
+      "stock_code": "600919.SH",
+      "stock_name": "江苏银行",
+      "amount_yi": 17.68234931,
+      "circulating_market_cap_yi": 2525.1422461088
     },
     {
       "rank": 207,
-      "stock_code": "002353.SZ",
-      "stock_name": "杰瑞股份",
-      "amount_yi": 21.0655553332,
-      "circulating_market_cap_yi": 533.0033285894999
+      "stock_code": "601857.SH",
+      "stock_name": "中国石油",
+      "amount_yi": 17.66097406,
+      "circulating_market_cap_yi": 20321.220766159
     },
     {
       "rank": 208,
-      "stock_code": "000066.SZ",
-      "stock_name": "中国长城",
-      "amount_yi": 21.0499816705,
-      "circulating_market_cap_yi": 399.6505809282
+      "stock_code": "300209.SZ",
+      "stock_name": "行云科技",
+      "amount_yi": 17.6496036664,
+      "circulating_market_cap_yi": 180.60115383309997
     },
     {
       "rank": 209,
-      "stock_code": "002472.SZ",
-      "stock_name": "双环传动",
-      "amount_yi": 21.0255692596,
-      "circulating_market_cap_yi": 318.9862570468
+      "stock_code": "002714.SZ",
+      "stock_name": "牧原股份",
+      "amount_yi": 17.5651460979,
+      "circulating_market_cap_yi": 1400.792523277
     },
     {
       "rank": 210,
-      "stock_code": "300803.SZ",
-      "stock_name": "指南针",
-      "amount_yi": 21.00691238,
-      "circulating_market_cap_yi": 418.1841798846
+      "stock_code": "600664.SH",
+      "stock_name": "哈药股份",
+      "amount_yi": 17.4661466,
+      "circulating_market_cap_yi": 123.9106858992
     },
     {
       "rank": 211,
-      "stock_code": "000426.SZ",
-      "stock_name": "兴业银锡",
-      "amount_yi": 21.0028483509,
-      "circulating_market_cap_yi": 383.7929353168
+      "stock_code": "002119.SZ",
+      "stock_name": "康强电子",
+      "amount_yi": 17.4405563315,
+      "circulating_market_cap_yi": 75.0192716
     },
     {
       "rank": 212,
-      "stock_code": "301171.SZ",
-      "stock_name": "易点天下",
-      "amount_yi": 20.976476132200002,
-      "circulating_market_cap_yi": 157.9864238112
+      "stock_code": "603179.SH",
+      "stock_name": "新泉股份",
+      "amount_yi": 17.37065303,
+      "circulating_market_cap_yi": 341.029855375
     },
     {
       "rank": 213,
-      "stock_code": "300684.SZ",
-      "stock_name": "中石科技",
-      "amount_yi": 20.888657673599997,
-      "circulating_market_cap_yi": 128.473211156
+      "stock_code": "688167.SH",
+      "stock_name": "炬光科技",
+      "amount_yi": 17.30224013,
+      "circulating_market_cap_yi": 189.1508860564
     },
     {
       "rank": 214,
-      "stock_code": "000001.SZ",
-      "stock_name": "平安银行",
-      "amount_yi": 20.7784293727,
-      "circulating_market_cap_yi": 2371.3747059002003
+      "stock_code": "688205.SH",
+      "stock_name": "德科立",
+      "amount_yi": 17.30040208,
+      "circulating_market_cap_yi": 161.4190415856
     },
     {
       "rank": 215,
-      "stock_code": "300442.SZ",
-      "stock_name": "润泽科技",
-      "amount_yi": 20.664689616300002,
-      "circulating_market_cap_yi": 855.9110619163
+      "stock_code": "688082.SH",
+      "stock_name": "盛美上海",
+      "amount_yi": 17.25903224,
+      "circulating_market_cap_yi": 1234.082393527
     },
     {
       "rank": 216,
-      "stock_code": "600460.SH",
-      "stock_name": "士兰微",
-      "amount_yi": 20.60382067,
-      "circulating_market_cap_yi": 399.3772428
+      "stock_code": "600309.SH",
+      "stock_name": "万华化学",
+      "amount_yi": 17.22760097,
+      "circulating_market_cap_yi": 2191.9562325252
     },
     {
       "rank": 217,
-      "stock_code": "000815.SZ",
-      "stock_name": "美利云",
-      "amount_yi": 20.5412299416,
-      "circulating_market_cap_yi": 111.65924342099999
+      "stock_code": "688432.SH",
+      "stock_name": "有研硅",
+      "amount_yi": 17.21421748,
+      "circulating_market_cap_yi": 442.1067849198
     },
     {
       "rank": 218,
-      "stock_code": "688432.SH",
-      "stock_name": "有研硅",
-      "amount_yi": 20.40576258,
-      "circulating_market_cap_yi": 450.74608488
+      "stock_code": "002931.SZ",
+      "stock_name": "锋龙股份",
+      "amount_yi": 16.9223794523,
+      "circulating_market_cap_yi": 101.5715352012
     },
     {
       "rank": 219,
-      "stock_code": "601169.SH",
-      "stock_name": "北京银行",
-      "amount_yi": 20.33401213,
-      "circulating_market_cap_yi": 1289.722040592
+      "stock_code": "300014.SZ",
+      "stock_name": "亿纬锂能",
+      "amount_yi": 16.8876472177,
+      "circulating_market_cap_yi": 959.8630040160001
     },
     {
       "rank": 220,
-      "stock_code": "300017.SZ",
-      "stock_name": "网宿科技",
-      "amount_yi": 20.221896208900002,
-      "circulating_market_cap_yi": 379.34507736090006
+      "stock_code": "002897.SZ",
+      "stock_name": "意华股份",
+      "amount_yi": 16.8790422639,
+      "circulating_market_cap_yi": 92.76904020159999
     },
     {
       "rank": 221,
-      "stock_code": "301666.SZ",
-      "stock_name": "大普微",
-      "amount_yi": 20.1688689664,
-      "circulating_market_cap_yi": 100.12037952099999
+      "stock_code": "300418.SZ",
+      "stock_name": "昆仑万维",
+      "amount_yi": 16.779202805,
+      "circulating_market_cap_yi": 416.932482435
     },
     {
       "rank": 222,
-      "stock_code": "603501.SH",
-      "stock_name": "豪威集团",
-      "amount_yi": 20.1644698,
-      "circulating_market_cap_yi": 1016.7931471912
+      "stock_code": "603061.SH",
+      "stock_name": "金海通",
+      "amount_yi": 16.70989681,
+      "circulating_market_cap_yi": 200.7177
     },
     {
       "rank": 223,
-      "stock_code": "688143.SH",
-      "stock_name": "长盈通",
-      "amount_yi": 19.86473087,
-      "circulating_market_cap_yi": 148.2424422148
+      "stock_code": "688802.SH",
+      "stock_name": "沐曦股份",
+      "amount_yi": 16.70429849,
+      "circulating_market_cap_yi": 131.92799886
     },
     {
       "rank": 224,
-      "stock_code": "601985.SH",
-      "stock_name": "中国核电",
-      "amount_yi": 19.7517622,
-      "circulating_market_cap_yi": 1829.7903036122998
+      "stock_code": "688143.SH",
+      "stock_name": "长盈通",
+      "amount_yi": 16.69090314,
+      "circulating_market_cap_yi": 146.4355131312
     },
     {
       "rank": 225,
-      "stock_code": "002149.SZ",
-      "stock_name": "西部材料",
-      "amount_yi": 19.7487350709,
-      "circulating_market_cap_yi": 154.6424744832
+      "stock_code": "600619.SH",
+      "stock_name": "海立股份",
+      "amount_yi": 16.50985308,
+      "circulating_market_cap_yi": 122.32209369
     },
     {
       "rank": 226,
-      "stock_code": "600547.SH",
-      "stock_name": "山东黄金",
-      "amount_yi": 19.73052739,
-      "circulating_market_cap_yi": 889.8759520314
+      "stock_code": "603920.SH",
+      "stock_name": "世运电路",
+      "amount_yi": 16.36160752,
+      "circulating_market_cap_yi": 288.1648675683
     },
     {
       "rank": 227,
-      "stock_code": "603920.SH",
-      "stock_name": "世运电路",
-      "amount_yi": 19.68700793,
-      "circulating_market_cap_yi": 288.8854598853
+      "stock_code": "000711.SZ",
+      "stock_name": "京蓝科技",
+      "amount_yi": 16.2997066676,
+      "circulating_market_cap_yi": 114.550922196
     },
     {
       "rank": 228,
-      "stock_code": "688627.SH",
-      "stock_name": "精智达",
-      "amount_yi": 19.62792007,
-      "circulating_market_cap_yi": 235.14769487659999
+      "stock_code": "603501.SH",
+      "stock_name": "豪威集团",
+      "amount_yi": 16.23743833,
+      "circulating_market_cap_yi": 1019.4501669368
     },
     {
       "rank": 229,
-      "stock_code": "603078.SH",
-      "stock_name": "江化微",
-      "amount_yi": 19.59163509,
-      "circulating_market_cap_yi": 117.0794684928
+      "stock_code": "300672.SZ",
+      "stock_name": "国科微",
+      "amount_yi": 16.2321342984,
+      "circulating_market_cap_yi": 280.9690475638
     },
     {
       "rank": 230,
-      "stock_code": "688220.SH",
-      "stock_name": "翱捷科技",
-      "amount_yi": 19.48864394,
-      "circulating_market_cap_yi": 314.2276278168
+      "stock_code": "300829.SZ",
+      "stock_name": "金丹科技",
+      "amount_yi": 16.1785264897,
+      "circulating_market_cap_yi": 64.1591067096
     },
     {
       "rank": 231,
-      "stock_code": "301377.SZ",
-      "stock_name": "鼎泰高科",
-      "amount_yi": 19.4281047349,
-      "circulating_market_cap_yi": 217.14205107760003
+      "stock_code": "600330.SH",
+      "stock_name": "天通股份",
+      "amount_yi": 16.01734946,
+      "circulating_market_cap_yi": 199.816375392
     },
     {
       "rank": 232,
-      "stock_code": "600715.SH",
-      "stock_name": "文投控股",
-      "amount_yi": 19.26492304,
-      "circulating_market_cap_yi": 86.7298789023
+      "stock_code": "300843.SZ",
+      "stock_name": "胜蓝股份",
+      "amount_yi": 15.989638713,
+      "circulating_market_cap_yi": 190.1056650795
     },
     {
       "rank": 233,
-      "stock_code": "600028.SH",
-      "stock_name": "中国石化",
-      "amount_yi": 19.25995174,
-      "circulating_market_cap_yi": 5319.229869865
+      "stock_code": "600941.SH",
+      "stock_name": "中国移动",
+      "amount_yi": 15.90198807,
+      "circulating_market_cap_yi": 942.3090995745999
     },
     {
       "rank": 234,
-      "stock_code": "601628.SH",
-      "stock_name": "中国人寿",
-      "amount_yi": 19.16134945,
-      "circulating_market_cap_yi": 7975.41199
+      "stock_code": "301666.SZ",
+      "stock_name": "大普微",
+      "amount_yi": 15.8637024814,
+      "circulating_market_cap_yi": 99.03856294200001
     },
     {
       "rank": 235,
-      "stock_code": "688777.SH",
-      "stock_name": "中控技术",
-      "amount_yi": 19.08335612,
-      "circulating_market_cap_yi": 484.127455725
+      "stock_code": "600667.SH",
+      "stock_name": "太极实业",
+      "amount_yi": 15.85343374,
+      "circulating_market_cap_yi": 267.5082445662
     },
     {
       "rank": 236,
-      "stock_code": "002771.SZ",
-      "stock_name": "真视通",
-      "amount_yi": 19.0383192623,
-      "circulating_market_cap_yi": 39.441370332
+      "stock_code": "600118.SH",
+      "stock_name": "中国卫星",
+      "amount_yi": 15.82108267,
+      "circulating_market_cap_yi": 602.7147121094999
     },
     {
       "rank": 237,
-      "stock_code": "601208.SH",
-      "stock_name": "东材科技",
-      "amount_yi": 19.01955862,
-      "circulating_market_cap_yi": 314.7730050388
+      "stock_code": "301217.SZ",
+      "stock_name": "铜冠铜箔",
+      "amount_yi": 15.774837935299999,
+      "circulating_market_cap_yi": 584.45595852
     },
     {
       "rank": 238,
-      "stock_code": "002565.SZ",
-      "stock_name": "顺灏股份",
-      "amount_yi": 19.0004600826,
-      "circulating_market_cap_yi": 108.115427544
+      "stock_code": "688409.SH",
+      "stock_name": "富创精密",
+      "amount_yi": 15.74155163,
+      "circulating_market_cap_yi": 394.0013990457
     },
     {
       "rank": 239,
-      "stock_code": "002164.SZ",
-      "stock_name": "宁波东力",
-      "amount_yi": 18.911252127,
-      "circulating_market_cap_yi": 122.29468395069999
+      "stock_code": "600103.SH",
+      "stock_name": "青山纸业",
+      "amount_yi": 15.64966126,
+      "circulating_market_cap_yi": 83.4048050719
     },
     {
       "rank": 240,
-      "stock_code": "002354.SZ",
-      "stock_name": "天娱数科",
-      "amount_yi": 18.722694552300002,
-      "circulating_market_cap_yi": 118.770545867
+      "stock_code": "000063.SZ",
+      "stock_name": "中兴通讯",
+      "amount_yi": 15.6284229695,
+      "circulating_market_cap_yi": 1117.66489188
     },
     {
       "rank": 241,
-      "stock_code": "688205.SH",
-      "stock_name": "德科立",
-      "amount_yi": 18.69441843,
-      "circulating_market_cap_yi": 163.6802139152
+      "stock_code": "000338.SZ",
+      "stock_name": "潍柴动力",
+      "amount_yi": 15.3859759468,
+      "circulating_market_cap_yi": 996.5498222845
     },
     {
       "rank": 242,
-      "stock_code": "002929.SZ",
-      "stock_name": "润建股份",
-      "amount_yi": 18.6714069348,
-      "circulating_market_cap_yi": 119.9252519424
+      "stock_code": "688502.SH",
+      "stock_name": "茂莱光学",
+      "amount_yi": 15.31710034,
+      "circulating_market_cap_yi": 274.5652624
     },
     {
       "rank": 243,
-      "stock_code": "600111.SH",
-      "stock_name": "北方稀土",
-      "amount_yi": 18.65333327,
-      "circulating_market_cap_yi": 1177.4269447394
+      "stock_code": "000410.SZ",
+      "stock_name": "沈阳机床",
+      "amount_yi": 15.2680416869,
+      "circulating_market_cap_yi": 130.8756173112
     },
     {
       "rank": 244,
-      "stock_code": "301052.SZ",
-      "stock_name": "果麦文化",
-      "amount_yi": 18.626783975,
-      "circulating_market_cap_yi": 40.3445684232
+      "stock_code": "688025.SH",
+      "stock_name": "杰普特",
+      "amount_yi": 15.23054551,
+      "circulating_market_cap_yi": 290.6231157648
     },
     {
       "rank": 245,
-      "stock_code": "603118.SH",
-      "stock_name": "共进股份",
-      "amount_yi": 18.62244476,
-      "circulating_market_cap_yi": 115.5721764008
+      "stock_code": "688126.SH",
+      "stock_name": "沪硅产业",
+      "amount_yi": 15.17263944,
+      "circulating_market_cap_yi": 648.6792630729999
     },
     {
       "rank": 246,
-      "stock_code": "688213.SH",
-      "stock_name": "思特威",
-      "amount_yi": 18.57828299,
-      "circulating_market_cap_yi": 286.45736504
+      "stock_code": "300458.SZ",
+      "stock_name": "全志科技",
+      "amount_yi": 15.023368005999998,
+      "circulating_market_cap_yi": 224.76315493200002
     },
     {
       "rank": 247,
-      "stock_code": "301282.SZ",
-      "stock_name": "金禄电子",
-      "amount_yi": 18.4975876328,
-      "circulating_market_cap_yi": 72.92666237499999
+      "stock_code": "002584.SZ",
+      "stock_name": "西陇科学",
+      "amount_yi": 15.011886990399999,
+      "circulating_market_cap_yi": 44.69784450019999
     },
     {
       "rank": 248,
-      "stock_code": "300454.SZ",
-      "stock_name": "深信服",
-      "amount_yi": 18.4469178204,
-      "circulating_market_cap_yi": 352.77296140619995
+      "stock_code": "002415.SZ",
+      "stock_name": "海康威视",
+      "amount_yi": 14.976341525,
+      "circulating_market_cap_yi": 3089.241001965
     },
     {
       "rank": 249,
-      "stock_code": "002600.SZ",
-      "stock_name": "领益智造",
-      "amount_yi": 18.3732118623,
-      "circulating_market_cap_yi": 817.6241160989999
+      "stock_code": "002929.SZ",
+      "stock_name": "润建股份",
+      "amount_yi": 14.9611939745,
+      "circulating_market_cap_yi": 117.195739344
     },
     {
       "rank": 250,
-      "stock_code": "603186.SH",
-      "stock_name": "华正新材",
-      "amount_yi": 18.2999416,
-      "circulating_market_cap_yi": 216.0259757004
+      "stock_code": "301165.SZ",
+      "stock_name": "锐捷网络",
+      "amount_yi": 14.9601610389,
+      "circulating_market_cap_yi": 884.0045449494
     },
     {
       "rank": 251,
-      "stock_code": "688775.SH",
-      "stock_name": "影石创新",
-      "amount_yi": 18.15717932,
-      "circulating_market_cap_yi": 313.045384817
+      "stock_code": "600028.SH",
+      "stock_name": "中国石化",
+      "amount_yi": 14.91890807,
+      "circulating_market_cap_yi": 5451.73737552
     },
     {
       "rank": 252,
-      "stock_code": "000776.SZ",
-      "stock_name": "广发证券",
-      "amount_yi": 18.1484113178,
-      "circulating_market_cap_yi": 1166.6401438536002
+      "stock_code": "601919.SH",
+      "stock_name": "中远海控",
+      "amount_yi": 14.87995614,
+      "circulating_market_cap_yi": 2221.1967908112
     },
     {
       "rank": 253,
-      "stock_code": "301486.SZ",
-      "stock_name": "致尚科技",
-      "amount_yi": 17.9005319422,
-      "circulating_market_cap_yi": 114.70134003900002
+      "stock_code": "301171.SZ",
+      "stock_name": "易点天下",
+      "amount_yi": 14.8760834145,
+      "circulating_market_cap_yi": 148.1876475252
     },
     {
       "rank": 254,
-      "stock_code": "301095.SZ",
-      "stock_name": "广立微",
-      "amount_yi": 17.8983667399,
-      "circulating_market_cap_yi": 124.29927755300001
+      "stock_code": "300007.SZ",
+      "stock_name": "汉威科技",
+      "amount_yi": 14.7757930337,
+      "circulating_market_cap_yi": 118.30445019960001
     },
     {
       "rank": 255,
-      "stock_code": "688729.SH",
-      "stock_name": "屹唐股份",
-      "amount_yi": 17.87941782,
-      "circulating_market_cap_yi": 423.59784133410005
+      "stock_code": "601211.SH",
+      "stock_name": "国泰海通",
+      "amount_yi": 14.75240273,
+      "circulating_market_cap_yi": 2166.6538802664
     },
     {
       "rank": 256,
-      "stock_code": "603533.SH",
-      "stock_name": "掌阅科技",
-      "amount_yi": 17.86299476,
-      "circulating_market_cap_yi": 118.67770418399999
+      "stock_code": "000426.SZ",
+      "stock_name": "兴业银锡",
+      "amount_yi": 14.688847672,
+      "circulating_market_cap_yi": 375.9821632752
     },
     {
       "rank": 257,
-      "stock_code": "600549.SH",
-      "stock_name": "厦门钨业",
-      "amount_yi": 17.82115462,
-      "circulating_market_cap_yi": 539.8359698520001
+      "stock_code": "300124.SZ",
+      "stock_name": "汇川技术",
+      "amount_yi": 14.5969349495,
+      "circulating_market_cap_yi": 1337.920403566
     },
     {
       "rank": 258,
-      "stock_code": "600418.SH",
-      "stock_name": "江淮汽车",
-      "amount_yi": 17.69287251,
-      "circulating_market_cap_yi": 419.5025620895
+      "stock_code": "688172.SH",
+      "stock_name": "燕东微",
+      "amount_yi": 14.55224907,
+      "circulating_market_cap_yi": 530.0890678842
     },
     {
       "rank": 259,
-      "stock_code": "688801.SH",
-      "stock_name": "燧原科技",
-      "amount_yi": 17.62977412,
-      "circulating_market_cap_yi": 75.5393715
+      "stock_code": "002821.SZ",
+      "stock_name": "凯莱英",
+      "amount_yi": 14.530991446400002,
+      "circulating_market_cap_yi": 449.42552580640006
     },
     {
       "rank": 260,
-      "stock_code": "601919.SH",
-      "stock_name": "中远海控",
-      "amount_yi": 17.48888709,
-      "circulating_market_cap_yi": 2191.1806179624
+      "stock_code": "002938.SZ",
+      "stock_name": "鹏鼎控股",
+      "amount_yi": 14.5045200817,
+      "circulating_market_cap_yi": 1202.98846252
     },
     {
       "rank": 261,
-      "stock_code": "300458.SZ",
-      "stock_name": "全志科技",
-      "amount_yi": 17.454137554000003,
-      "circulating_market_cap_yi": 228.50920751419997
+      "stock_code": "000651.SZ",
+      "stock_name": "格力电器",
+      "amount_yi": 14.4939061272,
+      "circulating_market_cap_yi": 2211.7726679892
     },
     {
       "rank": 262,
-      "stock_code": "688249.SH",
-      "stock_name": "晶合集成",
-      "amount_yi": 17.37032355,
-      "circulating_market_cap_yi": 631.432125995
+      "stock_code": "002396.SZ",
+      "stock_name": "星网锐捷",
+      "amount_yi": 14.294245393099999,
+      "circulating_market_cap_yi": 179.20441407959999
     }
   ],
   "explorer": {
@@ -11790,7 +11798,8 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "crowding": [
       0.3315332516109537,
@@ -16387,7 +16396,8 @@
       0.4365672462725832,
       0.4358677735891335,
       0.44858301593081257,
-      0.46743322135192944
+      0.46743322135192944,
+      0.45942666265724486
     ],
     "turnover_total_yi": [
       1976.6167191729999,
@@ -20984,7 +20994,8 @@
       13829.272206426298,
       13172.1706050792,
       19994.8482688475,
-      23234.2507173205
+      23234.2507173205,
+      18993.775596533702
     ],
     "industry_dates": [
       "2016-01-04",
@@ -23635,7 +23646,8 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "industry_names": [
       "农林牧渔",
@@ -26320,7 +26332,8 @@
         0.016032723884563418,
         0.016886572215161693,
         0.014555082539572314,
-        0.011832271549801222
+        0.011832271549801222,
+        0.011970788250056739
       ],
       [
         0.06979734988456324,
@@ -28971,7 +28984,8 @@
         0.04636221918407698,
         0.048520065360469655,
         0.04535540400464224,
-        0.042687736322386635
+        0.042687736322386635,
+        0.04427045608809102
       ],
       [
         0.011642231057174515,
@@ -31622,7 +31636,8 @@
         0.003499949070863489,
         0.003275809039586954,
         0.003406900578492184,
-        0.002560965617696584
+        0.002560965617696584,
+        0.0036468605149594965
       ],
       [
         0.03977477800001324,
@@ -34273,7 +34288,8 @@
         0.03891711583438982,
         0.045944339903260856,
         0.04368227354531677,
-        0.03804744232948297
+        0.03804744232948297,
+        0.04630893349608809
       ],
       [
         0.06424827722809023,
@@ -36924,7 +36940,8 @@
         0.2485812397114754,
         0.24505523603975454,
         0.2670691169657721,
-        0.2979969246589925
+        0.2979969246589925,
+        0.28166152312174964
       ],
       [
         0.03678979733392166,
@@ -39575,7 +39592,8 @@
         0.03995289458941669,
         0.038999429053068455,
         0.03543798466106301,
-        0.033790717097733985
+        0.033790717097733985,
+        0.035534734857769625
       ],
       [
         0.017946216240403257,
@@ -42226,7 +42244,8 @@
         0.020794866885407458,
         0.020784411694989114,
         0.018796790449116182,
-        0.017041862391414517
+        0.017041862391414517,
+        0.016617223403587032
       ],
       [
         0.020789808774005762,
@@ -44877,7 +44896,8 @@
         0.021915850059474724,
         0.018881428921820785,
         0.016389845176589042,
-        0.01513133262602343
+        0.01513133262602343,
+        0.018037159617365506
       ],
       [
         0.022535951378844406,
@@ -47528,7 +47548,8 @@
         0.009140185840478463,
         0.008530506680605232,
         0.007190065401670914,
-        0.005868817744664739
+        0.005868817744664739,
+        0.005626392708114482
       ],
       [
         0.02868328389875672,
@@ -50179,7 +50200,8 @@
         0.01118107345155496,
         0.011216560922717538,
         0.00988734976465491,
-        0.008975328436076608
+        0.008975328436076608,
+        0.00921417763716968
       ],
       [
         0.06540013406847403,
@@ -52830,7 +52852,8 @@
         0.057833230473896255,
         0.057295910677043815,
         0.050032148016493146,
-        0.04346853398905191
+        0.04346853398905191,
+        0.052078667087386274
       ],
       [
         0.029287280432278212,
@@ -55481,7 +55504,8 @@
         0.01847018107683245,
         0.017318186279164764,
         0.017250080431662144,
-        0.015562369896097059
+        0.015562369896097059,
+        0.01571620300825693
       ],
       [
         0.029036878940198595,
@@ -58132,7 +58156,8 @@
         0.0140193585980329,
         0.01385027432127638,
         0.01230953623122376,
-        0.011097959471263592
+        0.011097959471263592,
+        0.011453136854523016
       ],
       [
         0.05647380890849327,
@@ -60783,7 +60808,8 @@
         0.006789194428834122,
         0.006051028304983054,
         0.005655694737358373,
-        0.005235070679844474
+        0.005235070679844474,
+        0.008635922267241839
       ],
       [
         0.02960647208125626,
@@ -63434,7 +63460,8 @@
         0.011363620563399858,
         0.013336981696650574,
         0.010852792080452624,
-        0.009044182186540246
+        0.009044182186540246,
+        0.008445740631118939
       ],
       [
         0.008031254974898493,
@@ -66085,7 +66112,8 @@
         0.0062737312213062895,
         0.005763455796064945,
         0.005498970729080584,
-        0.005411150602368087
+        0.005411150602368087,
+        0.005357438596956495
       ],
       [
         0.01797282108716117,
@@ -68736,7 +68764,8 @@
         0.030976254121387336,
         0.026685837230407364,
         0.024742534290564826,
-        0.02357166515318813
+        0.02357166515318813,
+        0.020507779287199022
       ],
       [
         0.05078612500041155,
@@ -71387,7 +71416,8 @@
         0.019711091973099684,
         0.017307149932388025,
         0.025388701111091774,
-        0.021707459101029496
+        0.021707459101029496,
+        0.015069934127685331
       ],
       [
         0.015576954868435874,
@@ -74038,7 +74068,8 @@
         0.0014088387007991918,
         0.0017218602971748882,
         0.0013650356809620941,
-        0.0015520816153635276
+        0.0015520816153635276,
+        0.0012752788789407675
       ],
       [
         0.015234284442193971,
@@ -76689,7 +76720,8 @@
         0.009246859618612244,
         0.00927372462947731,
         0.009979558918443416,
-        0.010164476821856198
+        0.010164476821856198,
+        0.01010036544042412
       ],
       [
         0.020886966348759813,
@@ -79340,7 +79372,8 @@
         0.012295493204804045,
         0.012793647461202675,
         0.01164453198845506,
-        0.010325579774318085
+        0.010325579774318085,
+        0.011483518695109008
       ],
       [
         0.050136151966086534,
@@ -81991,7 +82024,8 @@
         0.06839956224424044,
         0.06413874890276827,
         0.06306992458873448,
-        0.06342098272706582
+        0.06342098272706582,
+        0.0564371243682919
       ],
       [
         0.06573726736098444,
@@ -84642,7 +84676,8 @@
         0.07864099064954622,
         0.07759726389347463,
         0.07717356505039598,
-        0.08556110113481469
+        0.08556110113481469,
+        0.08440540699812073
       ],
       [
         0.026713361276625592,
@@ -87293,7 +87328,8 @@
         0.022004897636449004,
         0.023793320445094218,
         0.02409208645730654,
-        0.02408753011143983
+        0.02408753011143983,
+        0.0236169134912736
       ],
       [
         0.07949998784491064,
@@ -89944,7 +89980,8 @@
         0.05588601645709596,
         0.06062721623009971,
         0.0654347956815285,
-        0.06349254588549641
+        0.06349254588549641,
+        0.0741114473021042
       ],
       [
         0.043397626495154974,
@@ -92595,7 +92632,8 @@
         0.0346629890055129,
         0.031850159056999054,
         0.03275463809378283,
-        0.0333890510671207
+        0.0333890510671207,
+        0.030625466382073984
       ],
       [
         0.02984716280426924,
@@ -95246,7 +95284,8 @@
         0.07075826672064392,
         0.07526541344469163,
         0.07879265719683345,
-        0.07879721052092688
+        0.07879721052092688,
+        0.07549890730140046
       ],
       [
         0.00776693582235864,
@@ -97897,7 +97936,8 @@
         0.0059998760920001995,
         0.00681898870361313,
         0.005939865635416782,
-        0.005517199603215065
+        0.005517199603215065,
+        0.0062979435964395925
       ],
       [
         0.011449844759056365,
@@ -100548,7 +100588,8 @@
         0.008001741391089143,
         0.009631976120585417,
         0.006989851306716407,
-        0.006276422285767504
+        0.006276422285767504,
+        0.0061938357900874486
       ],
       [
         0.01398683306180316,
@@ -103199,7 +103240,8 @@
         0.008647666634570075,
         0.00834878645628799,
         0.007413661423985601,
-        0.006767506704487069
+        0.006767506704487069,
+        0.007982070301371165
       ],
       [
         0.0019207535397166632,
@@ -105850,7 +105892,8 @@
         0.0022320206761463823,
         0.002435710289117311,
         0.0018485572626218516,
-        0.0016165218944719842
+        0.0016165218944719842,
+        0.0018186498990439791
       ]
     ],
     "index_names": [
@@ -110459,7 +110502,8 @@
         3476.4697,
         3476.8816,
         3606.4868,
-        3674.4922
+        3674.4922,
+        3653.2225
       ],
       [
         5385.103,
@@ -115056,7 +115100,8 @@
         3898.2356,
         3900.5483,
         4063.064,
-        4114.3166
+        4114.3166,
+        4082.2679
       ],
       [
         null,
@@ -119653,7 +119698,8 @@
         2183.5837,
         2189.8234,
         2443.9643,
-        2542.1816
+        2542.1816,
+        2469.0919
       ],
       [
         null,
@@ -124250,7 +124296,8 @@
         1186.1418,
         1169.9913,
         1346.2544,
-        1422.0011
+        1422.0011,
+        1371.6805
       ],
       [
         5123.934,
@@ -128847,7 +128894,8 @@
         5890.4132,
         5863.3362,
         6313.6297,
-        6572.7335
+        6572.7335,
+        6496.3605
       ],
       [
         5278.921,
@@ -133444,7 +133492,8 @@
         4232.5113,
         4229.5244,
         4442.7928,
-        4531.1092
+        4531.1092,
+        4491.2866
       ],
       [
         4636.775,
@@ -138041,7 +138090,8 @@
         5541.5504,
         5531.8377,
         5982.906,
-        6265.0091
+        6265.0091,
+        6195.4446
       ],
       [
         null,
@@ -142638,16 +142688,17 @@
         2345.147,
         2343.8519,
         2531.7967,
-        2645.0884
+        2645.0884,
+        2606.1343
       ]
     ],
     "index_source": "Ricequant RQData"
   },
   "quality": {
-    "common_archive_dates": 4595,
-    "industry_archive_dates": 2649,
+    "common_archive_dates": 4596,
+    "industry_archive_dates": 2650,
     "history_start": "2008-01-02",
-    "latest_share_sum": 1.0,
+    "latest_share_sum": 1.0000000000000002,
     "complete": true,
     "stock_level_data_published": true,
     "stock_level_scope": "latest_complete_date_top_5_percent_by_turnover",
@@ -142696,7 +142747,7 @@
       "中证1000",
       "中证2000"
     ],
-    "rq_benchmark_latest_date": "2026-11-30",
+    "rq_benchmark_latest_date": "2026-12-01",
     "rq_benchmark_current_through_requested_date": true,
     "rq_benchmark_series_lengths_complete": true
   }
